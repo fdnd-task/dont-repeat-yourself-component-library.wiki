@@ -10,10 +10,6 @@ In [Sprint 14: Lose Your Head](https://github.com/fdnd-task/lose-your-head-the-c
 
 Deze sprint werken jullie verder aan de structuur van de site door ieder tenminste een component volgens de RAPPE principes in detail te ontwerpen en ontwikkelen. Je gebruikt daarbij container queries (the new responsive) om alle uitingen, dat wil zeggen verschillende manieren van verschijnen, van jouw component in CSS uit te werken.
 
-
-retrospective insights > sprint-planning
-afspraken mentoring dag
-
 ### Teamwerk
 
 Het is de bedoeling dat je aan het einde van deze sprint met je team een nette component-library hebt ingericht waarmee veel van de nodige functionaliteit van je project is uitgewerkt. Hiervoor moet misschien je manier van denken een beetje veranderen: In plaats van denken in termen van pagina’s ga je denken in termen van herbruikbare stukken code. Het voordeel is dat je jezelf minder hoeft te herhalen.
