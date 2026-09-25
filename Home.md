@@ -13,17 +13,13 @@ Tijdens deze sprint worden een aantal workshops aangeboden waar verschillende op
 
 Er staat ook een [Stagemarkt](stagemarkt.md) op het programma waar bedrijven en studenten kunnen kennismaken. In de studio kunnen de bedrijven en studenten vooruitkijken op een mogelijke afstudeerstage. 
 
-- [Sprint Planning](sprint-planning.md)
-- [Component as a Building Block](component-as-a-building-block.md)
-- [The New Responsive](the-new-responsive.md)
-- [Code/Design Review - Component](CDr1.md)
-- [Advanced Component Concepts](advanced-component-concepts.md)
-- [Typografie in Webdesign](typografie-in-webdesign.md)
-- [Code/Design Review - Component Library](CDr2.md)
-- [Sveltekit anti-patterns](sveltekit-anti-patterns.md)
-- [Compositie in Webdesign](compositie-in-webdesign.md)
-- [Wrap-up](wrap-up.md)
-- [Retrospect / Refinement](retrospect.md)
+- [Sprint Planning](https://github.com/fdnd-task/dont-repeat-yourself-component-library/wiki/Sprintplanning)
+- [Component as a Building Block](https://github.com/fdnd-task/dont-repeat-yourself-component-library/wiki/Component-as-a-building-block)
+- [The New Responsive](https://github.com/fdnd-task/dont-repeat-yourself-component-library/wiki/The-new-responsive)
+- [Code/Design Review - Component](https://github.com/fdnd-task/dont-repeat-yourself-component-library/wiki/Code-design-review-week-1)
+- [Compositie in Webdesign](https://github.com/fdnd-task/dont-repeat-yourself-component-library/wiki/Compositie-in-web-design)
+- [Wrap-up](https://github.com/fdnd-task/dont-repeat-yourself-component-library/wiki/Wrap%E2%80%90up)
+- [Retrospect](https://github.com/fdnd-task/dont-repeat-yourself-component-library/wiki/Retrospect)
 
 ## Definition of done
 
