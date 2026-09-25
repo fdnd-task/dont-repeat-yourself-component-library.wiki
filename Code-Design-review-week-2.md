@@ -1,7 +1,7 @@
 # Don't Repeat Yourself - Component Library
 
 ## Code/Design review - Component Library
-
+<!--
 ### Opdracht: Code & Design Review voorbereiden
 
 Om een indruk te krijgen van hoe jullie RAPPE componenten maken, gaan wij aan de hand van een aantal FDND Agency conventies naar jullie code kijken. Om dit gericht te kunnen doen bereiden jullie de code & design review goed voor. 
@@ -31,3 +31,4 @@ _Dit is hoe een issue er vervolgens uit kan komen te zien:_
 * Issue [Text alignment](https://docs.fdnd.nl/conventies.html#rules-for-readable-text)
 * Issue [Modular scale for typography](https://docs.fdnd.nl/conventies.html#modular-scale-for-typography)
 * Issue [Better dark mode](https://docs.fdnd.nl/conventies.html#better-dark-mode)
+-->
