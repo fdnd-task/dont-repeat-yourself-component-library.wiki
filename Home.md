@@ -11,8 +11,6 @@ Je leert hoe je herbruikbare stukken code op een systematische manier ontsluit z
 
 Tijdens deze sprint worden een aantal workshops aangeboden waar verschillende opdrachten in aan bod komen. 
 
-Er staat ook een [Stagemarkt](stagemarkt.md) op het programma waar bedrijven en studenten kunnen kennismaken. In de studio kunnen de bedrijven en studenten vooruitkijken op een mogelijke afstudeerstage. 
-
 - [Sprint Planning](https://github.com/fdnd-task/dont-repeat-yourself-component-library/wiki/Sprintplanning)
 - [Component as a Building Block](https://github.com/fdnd-task/dont-repeat-yourself-component-library/wiki/Component-as-a-building-block)
 - [The New Responsive](https://github.com/fdnd-task/dont-repeat-yourself-component-library/wiki/The-new-responsive)
