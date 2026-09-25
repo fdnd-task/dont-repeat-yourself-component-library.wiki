@@ -6,7 +6,7 @@ Project en werkzaamheden plannen met je team.
 
 ### Aanpak
 
-In [Sprint 14: Lose Your Head](https://github.com/fdnd-task/lose-your-head-the-client-case) ben je begonnen met het ontwerpen en maken van een opdracht voor een opdrachtgever met een framework en headless CMS. Daarbij stond het framework (Sveltekit) en het headless CMS (Directus) vast. In [Sprint 15: Choices, Choices](https://github.com/fdnd-task/choices-choices-the-tech-stack) heb je met je team verder gewerkt aan het project. Jullie site staat gepubliceerd op Netlify en is bereikbaar via een dev-link. Beoogde pagina’s zijn uitgewerkt en bereikbaar via de navigatie of interne links én jullie site is mobile-first, responsive en accessible. Ook is jullie website getest en zijn testresultaten navolgbaar verwerkt.
+In [Sprint 14: Lose Your Head](https://github.com/fdnd-task/lose-your-head-the-client-case) ben je begonnen met het ontwerpen en maken van een opdracht voor een opdrachtgever met een framework en headless CMS. Daarbij stond het framework (Sveltekit) en het headless CMS (Directus) vast.
 
 Deze sprint werken jullie verder aan de structuur van de site door ieder tenminste een component volgens de RAPPE principes in detail te ontwerpen en ontwikkelen. Je gebruikt daarbij container queries (the new responsive) om alle uitingen, dat wil zeggen verschillende manieren van verschijnen, van jouw component in CSS uit te werken.
 
@@ -26,13 +26,9 @@ Door met elkaar, per user-story de componenten in een web-project te identificer
 
 #### Sprintplanning
 
-Lees de de instructies van de workshops van vandaag goed door en bekijk het programma van Sprint 16 - DRY! Verwerk de feedback van de Sprint Review van sprint 15, maak issues van de taken waar je mee aan de slag wil deze sprint. Teken een schema op het whiteboard voor de komende drie weken en neem belangrijke teamresultaten op. Bijvoorbeeld wanneer een user-story af moet zijn en wie dit gaat doen. Doe een [sprintplanning](https://github.com/fdnd-task/lose-your-head-the-client-case/blob/main/docs/projectinrichting.md#2-sprint-planning) op basis van de verzamelde informatie.
+Lees de de instructies van de workshops van vandaag goed door en bekijk het programma van Sprint 15 - DRY! Verwerk de feedback van de Sprint Review van sprint 14, maak issues van de taken die nog missen. Teken een schema op het whiteboard voor de komende drie weken en neem belangrijke teamresultaten op. Bijvoorbeeld wanneer een user-story af moet zijn en wie dit gaat doen. Doe een [sprintplanning](https://github.com/fdnd-task/lose-your-head-the-client-case/wiki/Projectinrichting#2-sprint-planning).
 
 **N.B.:** aan het eind van de sprintplanning staan alle user-stories, componenten en andere taken die deze sprint opgepakt worden klaar in de ToDo kolom, en is er *commitment* op gegeven door het hele team.
-
-### Individueel werk
-
-
 
 ### 💪 Extra uitdagingen
 
