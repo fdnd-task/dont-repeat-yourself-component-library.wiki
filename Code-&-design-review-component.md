@@ -1,6 +1,6 @@
 # Don't Repeat Yourself - Component Library
 
-## Code/Design review - Component
+## Code & Design review - Component
 
 Jullie zijn voor de website van de opdrachtgever een component library aan het ontwerpen en maken. 
 Een component library zorgt voor herbruikbaarheid, consistentie en schaalbaarheid binnen projecten.
