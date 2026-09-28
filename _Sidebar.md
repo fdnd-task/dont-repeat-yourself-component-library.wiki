@@ -6,5 +6,6 @@
 4. [The New Responsive](https://github.com/fdnd-task/dont-repeat-yourself-component-library/wiki/the-new-responsive)
 5. [Code & Design Review - Component](https://github.com/fdnd-task/dont-repeat-yourself-component-library/wiki/code-&-design-review-week-1)
 6. [Composition in Webdesign](https://github.com/fdnd-task/dont-repeat-yourself-component-library/wiki/composition-in-web-design)
-7. [Wrap-up](https://github.com/fdnd-task/dont-repeat-yourself-component-library/wiki/Wrap%E2%80%90up)
-8. [Retrospect](https://github.com/fdnd-task/dont-repeat-yourself-component-library/wiki/retrospect)
+7. [Advanced Component Concepts](https://github.com/fdnd-task/dont-repeat-yourself-component-library/wiki/advanced-components-concepts)
+8. [Wrap-up](https://github.com/fdnd-task/dont-repeat-yourself-component-library/wiki/Wrap%E2%80%90up)
+9. [Retrospect](https://github.com/fdnd-task/dont-repeat-yourself-component-library/wiki/retrospect)
