@@ -11,13 +11,13 @@ Je leert hoe je herbruikbare stukken code op een systematische manier ontsluit z
 
 Tijdens deze sprint worden een aantal workshops aangeboden waar verschillende opdrachten in aan bod komen. 
 
-- [Sprint Planning](https://github.com/fdnd-task/dont-repeat-yourself-component-library/wiki/Sprintplanning)
-- [Component as a Building Block](https://github.com/fdnd-task/dont-repeat-yourself-component-library/wiki/Component-as-a-building-block)
-- [The New Responsive](https://github.com/fdnd-task/dont-repeat-yourself-component-library/wiki/The-new-responsive)
-- [Code/Design Review - Component](https://github.com/fdnd-task/dont-repeat-yourself-component-library/wiki/Code-design-review-week-1)
-- [Compositie in Webdesign](https://github.com/fdnd-task/dont-repeat-yourself-component-library/wiki/Compositie-in-web-design)
-- [Wrap-up](https://github.com/fdnd-task/dont-repeat-yourself-component-library/wiki/Wrap%E2%80%90up)
-- [Retrospect](https://github.com/fdnd-task/dont-repeat-yourself-component-library/wiki/Retrospect)
+- [Sprint Planning](https://github.com/fdnd-task/dont-repeat-yourself-component-library/wiki/sprintplanning)
+- [Component as a Building Block](https://github.com/fdnd-task/dont-repeat-yourself-component-library/wiki/component-as-a-building-block)
+- [The New Responsive](https://github.com/fdnd-task/dont-repeat-yourself-component-library/wiki/the-new-responsive)
+- [Code & Design Review - Component](https://github.com/fdnd-task/dont-repeat-yourself-component-library/wiki/code-&-design-review-week-1)
+- [Composition in Webdesign](https://github.com/fdnd-task/dont-repeat-yourself-component-library/wiki/composition-in-web-design)
+- [Wrap-up](https://github.com/fdnd-task/dont-repeat-yourself-component-library/wiki/wrap%E2%80%90up)
+- [Retrospect](https://github.com/fdnd-task/dont-repeat-yourself-component-library/wiki/retrospect)
 
 ## Definition of done
 
