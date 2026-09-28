@@ -16,6 +16,7 @@ Tijdens deze sprint worden een aantal workshops aangeboden waar verschillende op
 - [The New Responsive](https://github.com/fdnd-task/dont-repeat-yourself-component-library/wiki/the-new-responsive)
 - [Code & Design Review - Component](https://github.com/fdnd-task/dont-repeat-yourself-component-library/wiki/code-&-design-review-week-1)
 - [Composition in Webdesign](https://github.com/fdnd-task/dont-repeat-yourself-component-library/wiki/composition-in-web-design)
+- [Advanced Component Concepts](https://github.com/fdnd-task/dont-repeat-yourself-component-library/wiki/advanced-components-concepts)
 - [Wrap-up](https://github.com/fdnd-task/dont-repeat-yourself-component-library/wiki/wrap%E2%80%90up)
 - [Retrospect](https://github.com/fdnd-task/dont-repeat-yourself-component-library/wiki/retrospect)
 
