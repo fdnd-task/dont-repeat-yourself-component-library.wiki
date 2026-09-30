@@ -1,6 +1,6 @@
 # Don't Repeat Yourself
 
-## Design Systems & Naamgeving
+## Component as a building block
 
 Over het structureren van componenten met een design system en een standaard in naamgeving.
 
