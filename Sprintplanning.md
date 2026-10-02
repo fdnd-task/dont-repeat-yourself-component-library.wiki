@@ -24,6 +24,8 @@ Door met elkaar, per user-story de componenten in een web-project te identificer
 
 Lees de de instructies van de workshops van vandaag goed door en bekijk het programma van Sprint 15 - DRY! Verwerk de feedback van de Sprint Review van sprint 14, maak issues van de taken die nog missen. Teken een schema op het whiteboard voor de komende drie weken en neem belangrijke teamresultaten op. Bijvoorbeeld wanneer een user-story af moet zijn en wie dit gaat doen. Doe een [sprintplanning](https://github.com/fdnd-task/lose-your-head-the-client-case/wiki/Projectinrichting#2-sprint-planning).
 
+**Neem de milestone `Sprint 15` mee op alle issues die je in je TODO kolom plaatst.**
+
 **N.B.:** aan het eind van de sprintplanning staan alle user-stories, componenten en andere taken die deze sprint opgepakt worden klaar in de ToDo kolom, en is er *commitment* op gegeven door het hele team.
 
 ### 💪 Extra uitdagingen
