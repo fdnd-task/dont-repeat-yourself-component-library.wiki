@@ -32,7 +32,7 @@ Doe deze oefening met je tafel.
    - Wat is het idee achter de methode?
    - Hoe ziet de mappenstructuur eruit?
    - Voor welk type project is het geschikt?
-3. Presenteer kort aan twee andere tafels wat je hebt gevonden.
+3. Presenteer kort aan een andere tafel wat je hebt gevonden.
 
 ### 2. Atomic design
 <!-- Presentatie vooraf -->
@@ -62,8 +62,10 @@ src/lib/
   organisms/
     Navbar.svelte
     LoginForm.svelte
-  templates/
-    DefaultLayout.svelte
+
+src/
+   +layout.svelte
+   +page.svelte
 ```
 
 **🛠️ Opdracht 2 (20 min)**
