@@ -70,7 +70,7 @@ src/routes
 src/routes/blog
    +layout.svelte
 
-src/routes/blog/[detail]
+src/routes/blog/[slug]
    +page.svelte
 ```
 
