@@ -82,7 +82,7 @@ Doe deze oefening met je team.
 2. Maak een lijst: welk component is een atom, molecule of organism?
 3. Herstructureer je `components/` map naar de Atomic Design indeling. Schrijf deze op het whiteboard
 4. Schrijf bij componenten waar je over twijfelt een `?`, bespreek met een ander team wat zij denken van jouw `?`'s
-3. Update je `CONTRIBUTING.md` met de conventie van atomic design
+3. Update je `CONTRIBUTING.md` met de conventie van Atomic Design
 
 ### 3. Naamgeving
 
@@ -106,37 +106,17 @@ Doe deze oefening in je team.
    - Wat is een voor- en nadeel?
 3. Presenteer kort aan een ander team wat je hebt gevonden.
 
-### 4. BEM
+### 4. Global CSS vs Component CSS
 
-Bij FDND gebruiken we de BEM (Block Element Modifier) methode.
-
-BEM beschrijft de relatie tussen een component en hun onderdelen:
-
-```css
-/* Block */
-.card { }
-
-/* Element (onderdeel van het block) */
-.card__title { }
-.card__image { }
-
-/* Modifier (variant van het block of element) */
-.card--featured { }
-.card__title--large { }
-```
-
-Vuistregels:
-- Gebruik `__` voor elementen binnen een block
-- Gebruik `--` voor varianten (modifiers)
-- Nest geen BEM-klassen in elkaar in je CSS (je wilt namelijk een zo laag mogelijke [specificty](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascade/Specificity) behouden)
+Studenten laten uitzoeken wat hoort nou in de Global en wat hoort nou op component context.
+Denk aan Modular scale voor typo les van Koop en hieraan toevoegen modular scale voor marge. 
 
 **🛠️ Opdracht 4 (30 min)**
 
 Doe dit met je team. 
 
-1. Kies alle drie één bestaand component en hernoem de CSS-klassen naar BEM-syntax.
-2. Bespreek met een docent: klopt de naamgeving?
-3. Update je `CONTRIBUTING.md` met de conventie over naamgeving
+1. Loop met je team door de componenten, bekijk welke styling daar naar de global css verhuist kan worden
+2. Bespreek de lijst met een docent.
 
 #### Extra bronnen
 
@@ -144,6 +124,9 @@ Doe dit met je team.
 - [BEM — officiële documentatie](https://getbem.com/)
 - [CSS architectuur vergelijking](https://css-tricks.com/methods-organize-css/)
 - [Modern CSS architecture guide](https://brandclickx.com/modern-css-architecture-guide/)
+- [Modular scale + vertical space - Carmen Ansio](https://dev.to/carmenansio/creating-a-modular-typography-scale-with-css-2d29)
+- [Using Modular Scale to Achieve Consistent Design - Joy Heron](https://joyheron.com/2020-modular-scale-migration)
+- [Modular scale + music - Heydon Pickering & Andy Bell](https://every-layout.dev/rudiments/modular-scale/)
 
 
 ### 💪 Extra uitdagingen
