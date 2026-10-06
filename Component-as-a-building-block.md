@@ -35,18 +35,18 @@ Doe deze oefening met je tafel.
 3. Presenteer kort aan twee andere tafels wat je hebt gevonden.
 
 ### 2. Atomic design
-
+<!-- Presentatie vooraf -->
 Bij FDND hebben we gekozen om het design system van Atomic design in te zetten. 
 
 Atomic Design deelt componenten in op abstractieniveau, van klein naar groot:
 
 | Niveau | Wat is het | Voorbeelden |
 |---|---|---|
-| **Atoms** | Kleinste bouwstenen, volledig generiek | `Button`, `Input`, `Badge`, `Icon` |
-| **Molecules** | Combinaties van atoms | `SearchBar`, `FormField`, `NavItem` |
-| **Organisms** | Complexe blokken met context | `Navbar`, `LoginForm`, `ProductCard` |
-| **Templates** | Pagina-layouts met slots, geen echte data | `DashboardLayout`, `AuthLayout` |
-| **Pages** | In SvelteKit: je `+page.svelte` bestanden | — |
+| **Atoms** | Kleinste bouwstenen, volledig generiek | `Button.svelte`, `Input.svelte`, `Badge.svelte`, `Icon.svelte` |
+| **Molecules** | Combinaties van atoms | `SearchBar.svelte`, `FormField.svelte`, `NavItem.svelte` |
+| **Organisms** | Complexe blokken met context | `Navbar.svelte`, `LoginForm.svelte`, `Card.svelte` |
+| **Templates** | Pagina-layouts | `+layout.svelte`, `+layout.server.js` |
+| **Pages** | In SvelteKit: je pagina bestanden | `+page.svelte`, `+page.server.js` |
 
 De mappenstructuur in SvelteKit ziet er bijv. zo uit:
 
