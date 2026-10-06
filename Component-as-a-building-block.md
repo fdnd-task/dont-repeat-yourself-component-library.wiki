@@ -63,9 +63,12 @@ src/lib/
     Navbar.svelte
     LoginForm.svelte
 
-src/
+src/routes
    +layout.svelte
    +page.svelte
+
+src/routes/blog
+   +layout.svelte
 ```
 
 **🛠️ Opdracht 2 (20 min)**
