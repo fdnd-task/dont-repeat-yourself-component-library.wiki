@@ -51,7 +51,7 @@ Atomic Design deelt componenten in op abstractieniveau, van klein naar groot:
 De mappenstructuur in SvelteKit ziet er bijv. zo uit:
 
 ```svelte
-src/lib/components/
+src/lib/
   atoms/
     Button.svelte
     Input.svelte
