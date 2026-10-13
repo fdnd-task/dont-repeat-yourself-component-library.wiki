@@ -1,6 +1,6 @@
 # Don't Repeat Yourself - Component Library
 
-## Compositie in Web design
+## Compositie in Webdesign
 
 Waarin je leert over hiërarchie, flow en layout
 
