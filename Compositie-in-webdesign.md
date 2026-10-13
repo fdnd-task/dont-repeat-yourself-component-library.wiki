@@ -2,6 +2,6 @@
 
 ## Compositie in Webdesign
 
-Waarin je leert over hiërarchie, flow en layout
+Waarin je leert over hiërarchie, flow, layout en spacing
 
 ### Aanpak
