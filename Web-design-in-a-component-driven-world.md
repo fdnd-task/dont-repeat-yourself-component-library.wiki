@@ -1,8 +1,8 @@
 # Don't repeat yourself - Component Library
 
-## The New Responsive
+## Web design in a component-driven world
 
-Waarin je leert over responsive design, container queries en user-preference queries
+Waarin je leert over macro and micro layout, container queries en user-preference queries
 
 ### Aanpak
 
@@ -25,6 +25,12 @@ Met CSS kan je ook steeds beter rekening houden met gebruikersinstellingen van h
 ![](the-new-responsive-circle.png)<br>
 _Responsive design betekent dat je rekening houdt met de viewpoort, met afwijkende schermen, én met gebruikerinstellingen._
 
+
+<!-- 
+Over media queries, 
+Over user preference media features 
+Over Container queries
+-->
 
 ## Responsive to the Form Factor
 _Responsive to the Form Factor_ betekent dat een website zich ook aanpast aan de vorm van een apparaat. Door de uitvinding van flexibele schermen kunnen handhelds gevouwen worden. Bijvoorbeeld Samsung is hiermee bezig. Sommige studenten hebben een smartphone met gevouwen scherm. (Stella?).
