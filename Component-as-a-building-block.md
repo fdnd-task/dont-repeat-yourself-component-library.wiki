@@ -108,15 +108,14 @@ Doe deze oefening in je team.
 
 ### 4. Global CSS vs Component CSS
 
-Studenten laten uitzoeken wat hoort nou in de Global en wat hoort nou op component context.
-Denk aan Modular scale voor typo les van Koop en hieraan toevoegen modular scale voor marge. 
+Met Svelte kun je styling component based doen, daardoor is de CSS alleen van toepassing op de elementen in dat bestand. Je hebt ook de global CSS, daar stop je meestal je custom variables en typografie styling in en misschien meer?
 
 **🛠️ Opdracht 4 (30 min)**
 
 Doe dit met je team. 
 
-1. Loop met je team door de componenten, bekijk welke styling daar naar de global css verhuist kan worden
-2. Bespreek de lijst met een docent.
+1. Doe eens een search of vraag een LLM wat thuis hoort in de global CSS, schrijf dit op het bord.
+2. Loop met je team door de componenten, bekijk welke styling daar naar de global css verhuist kan worden.
 
 #### Extra bronnen
 
