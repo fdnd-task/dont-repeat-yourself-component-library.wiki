@@ -17,7 +17,7 @@ Je hebt inmiddels een aantal componenten gebouwd (of aangepast) in je project. M
 
 Er zijn verschillende manieren om componenten in te delen. Elk systeem heeft zijn eigen logica en past beter bij bepaalde projecten.
 
-**🛠️ Opdracht 1 (30 min)**
+**🛠️ Opdracht 1**
 
 Doe deze oefening met je tafel.
 
@@ -74,7 +74,7 @@ src/routes/blog/[slug]
    +page.svelte
 ```
 
-**🛠️ Opdracht 2 (20 min)**
+**🛠️ Opdracht 2**
 
 Doe deze oefening met je team.
 
@@ -88,7 +88,7 @@ Doe deze oefening met je team.
 
 Naast structuur is ook de naamgeving van je CSS-klassen belangrijk. Zonder afspraken krijg je al snel namen als `.red-button`, `.button2` of `.nav-iets`. Er zijn verschillende methodes om dit te voorkomen.
 
-**🛠️ Opdracht 3 (20 min)**
+**🛠️ Opdracht 3**
 
 Doe deze oefening in je team.
 
@@ -110,7 +110,7 @@ Doe deze oefening in je team.
 
 Met Svelte kun je styling component based doen, daardoor is de CSS alleen van toepassing op de elementen in dat bestand. Je hebt ook de global CSS, daar stop je meestal je custom variables en typografie styling in en misschien meer?
 
-**🛠️ Opdracht 4 (30 min)**
+**🛠️ Opdracht 4**
 
 Doe dit met je team. 
 
