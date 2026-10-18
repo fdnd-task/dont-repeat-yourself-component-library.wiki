@@ -13,7 +13,7 @@ Tijdens deze sprint worden een aantal workshops aangeboden waar verschillende op
 
 - [Sprint Planning](https://github.com/fdnd-task/dont-repeat-yourself-component-library/wiki/sprintplanning)
 - [Component as a Building Block](https://github.com/fdnd-task/dont-repeat-yourself-component-library/wiki/component-as-a-building-block)
-- [The New Responsive](https://github.com/fdnd-task/dont-repeat-yourself-component-library/wiki/the-new-responsive)
+- [Web design in a component-driven world](https://github.com/fdnd-task/dont-repeat-yourself-component-library/wiki/web-design-in-a-component-driven-world)
 - [Code & Design Review - Component](https://github.com/fdnd-task/dont-repeat-yourself-component-library/wiki/code-&-design-review-component)
 - [Compositie in Webdesign](https://github.com/fdnd-task/dont-repeat-yourself-component-library/wiki/compositie-in-webdesign)
 - [Advanced Component Concepts](https://github.com/fdnd-task/dont-repeat-yourself-component-library/wiki/advanced-components-concepts)
