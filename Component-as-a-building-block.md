@@ -102,7 +102,7 @@ Doe deze oefening in je team.
 -->
 2. Schrijf per methode op het whiteboard:
    - Wat is het basisprincipe?
-   - Hoe zien klassenamen eruit?
+   - Hoe zien clasnames eruit?
    - Wat is een voor- en nadeel?
 3. Presenteer kort aan een ander team wat je hebt gevonden.
 
