@@ -123,7 +123,7 @@ Doe dit met je team.
 #### Extra bronnen
 
 - [Atomic Design — Brad Frost](https://bradfrost.com/blog/post/atomic-web-design/)
-- [BEM — officiële documentatie](https://getbem.com/)
+- [BEM — officiële documentatie](https://bem.info/en/methodology/naming-convention/)
 - [CSS architectuur vergelijking](https://css-tricks.com/methods-organize-css/)
 - [Modern CSS architecture guide](https://brandclickx.com/modern-css-architecture-guide/)
 - [Modular scale + vertical space - Carmen Ansio](https://dev.to/carmenansio/creating-a-modular-typography-scale-with-css-2d29)
