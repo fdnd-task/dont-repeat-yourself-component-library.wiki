@@ -1,10 +1,6 @@
-# Don't repeat yourself - Component Library
-
-## Web design in a component-driven world
-
 Waarin je leert over macro and micro layout, container queries en user-preference queries
 
-### Aanpak
+## Aanpak
 
 Je hebt na de sprint planning variaties geschetst van je component en een hifi ontwerp uitgewerkt. Vandaag gaan we aan de hand van het artikel [The new responsive: Web design in a component-driven world](https://web.dev/articles/new-responsive) onderzoeken wat responsive design betekent voor jouw component en hoe je moderne ontwikkelingen van CSS hiervoor kan gebruiken.
 
