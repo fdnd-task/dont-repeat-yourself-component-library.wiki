@@ -83,7 +83,7 @@ Doe deze oefening met je team.
 3. Herstructureer je `components/` map naar de Atomic Design indeling. Schrijf deze op het whiteboard
 4. Schrijf bij componenten waar je over twijfelt een `?`, bespreek met een ander team wat zij denken van jouw `?`'s
 3. Update je `CONTRIBUTING.md` met de conventie van Atomic Design
-
+<!--
 ### 3. Naamgeving
 
 Naast structuur is ook de naamgeving van je CSS-klassen belangrijk. Zonder afspraken krijg je al snel namen als `.red-button`, `.button2` of `.nav-iets`. Er zijn verschillende methodes om dit te voorkomen.
@@ -93,19 +93,20 @@ Naast structuur is ook de naamgeving van je CSS-klassen belangrijk. Zonder afspr
 Doe deze oefening in je team.
 
 1. Zoek online naar CSS-naamgevingsconventies. 
-<!-- Denk aan:
+---
+Denk aan:
    - **BEM** (Block Element Modifier)
    - **ITCSS** (Inverted Triangle CSS)
    - **SMACSS** (Scalable and Modular Architecture for CSS)
    - **OOCSS** (Object Oriented CSS)
    - **Utility-first** (zoals Tailwind)
--->
+---
 2. Schrijf per methode op het whiteboard:
    - Wat is het basisprincipe?
    - Hoe zien clasnames eruit?
    - Wat is een voor- en nadeel?
 3. Presenteer kort aan een ander team wat je hebt gevonden.
-
+-->
 <!--
 ### 4. Global CSS vs Component CSS
 
