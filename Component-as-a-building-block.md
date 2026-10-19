@@ -106,6 +106,7 @@ Doe deze oefening in je team.
    - Wat is een voor- en nadeel?
 3. Presenteer kort aan een ander team wat je hebt gevonden.
 
+<!--
 ### 4. Global CSS vs Component CSS
 
 Met Svelte kun je styling component based doen, daardoor is de CSS alleen van toepassing op de elementen in dat bestand. Je hebt ook de global CSS, daar stop je meestal je custom variables en typografie styling in en misschien meer?
@@ -116,6 +117,7 @@ Doe dit met je team.
 
 1. Doe eens een search of vraag een LLM wat thuis hoort in de global CSS, schrijf dit op het bord.
 2. Loop met je team door de componenten, bekijk welke styling daar naar de global css verhuist kan worden.
+-->
 
 #### Extra bronnen
 
