@@ -114,11 +114,11 @@ Onderzoek met je tafel welke Media Features van mediaqueries er zijn in Level 3,
 -->
 
 ### 👉 Opdracht User preference media features
-Ontwerp je component voor verschillende _User preference media features_.
+Ontwerp met je team een component voor verschillende _User preference media features_.
 
 Lees eerst met je team het onderdeel 'Responsive to the user' op https://web.dev/articles/new-responsive#responsive_to_the_user
 
-Dupliceer het ontwerp van je component in Figma en maak variaties op je design voor 
+Dupliceer het ontwerp van een van de componenten in Figma en maak variaties op je design voor 
 prefers-reduced-motion, prefers-contrast, prefers-color-scheme en inverted-colors. Zorg dat je ontwerp voldoet aan de instellingen van de gebruiker ... Maak een annotatie in je Figma waarin je de media-feature en het ontwerp uitlegt.
 
 Maak per variatie een breakdown, onderzoek hoe je de media feature in CSS goed kan gebruiken. 
