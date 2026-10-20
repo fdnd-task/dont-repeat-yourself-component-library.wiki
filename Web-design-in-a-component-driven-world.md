@@ -18,7 +18,7 @@ Sinds Ethan Marcotte in 2010 de term Responsive Web Design bedacht, zijn er in C
 
 Met CSS kan je ook steeds beter rekening houden met gebruikersinstellingen van het apparaat zoals light/dark modes, wel of geen animaties of high contrast. Je kan websites maken die zich aanpassen aan de gebruiker.
 
-![](the-new-responsive-circle.png)<br>
+<img width="1280" alt="" src="https://github.com/user-attachments/assets/89a3d58d-3a22-4e22-b55b-72227e8e97f2" />   
 _Responsive design betekent dat je rekening houdt met de viewpoort, met afwijkende schermen, én met gebruikerinstellingen._
 
 
@@ -29,7 +29,7 @@ Over Container queries
 -->
 
 ## Responsive to the Form Factor
-_Responsive to the Form Factor_ betekent dat een website zich ook aanpast aan de vorm van een apparaat. Door de uitvinding van flexibele schermen kunnen handhelds gevouwen worden. Bijvoorbeeld Samsung is hiermee bezig. Sommige studenten hebben een smartphone met gevouwen scherm. (Stella?).
+_Responsive to the Form Factor_ betekent dat een website zich aanpast aan de vorm van een apparaat. Door de uitvinding van flexibele schermen kunnen handhelds gevouwen worden. Bijvoorbeeld Samsung is hiermee bezig. Sommige studenten hebben een smartphone met gevouwen scherm. (Kate?).
 
 <!--
 > Flexponsive Design
@@ -39,10 +39,29 @@ _Responsive to the Form Factor_ betekent dat een website zich ook aanpast aan de
 > [Mastering Responsive Layouts for Foldables and 4K Screens](https://www.zignuts.com/blog/flexponsive-design-for-foldables-and-4k-screens)
 -->
 
-![](the-new-responsive-samsung-s-fold.webp)<br>
+<img width="768" alt="" src="https://github.com/user-attachments/assets/e02597ff-22d2-4628-839b-7a43b5d6e753" />   
 _Design prototype voor de Samsug S Fold_
 
 Om hier layouts voor te maken zijn _Viewport Segments API_ bedacht. Dit is nog in de experimentele fase, nog niet alle moderne browsers ondersteunen dit.  dit komt eraan! https://developer.mozilla.org/en-US/docs/Web/API/Viewport_segments_API
+```css
+/* Segments are laid out horizontally. */
+@media (horizontal-viewport-segments: 2) {
+  .wrapper {
+    flex-direction: row;
+  }
+
+  /* ... */
+}
+
+/* Segments are laid out vertically. */
+@media (vertical-viewport-segments: 2) {
+  .wrapper {
+    flex-direction: column;
+  }
+
+  /* ... */
+}
+```
 
 ### 👉 Opdracht Foldable screens
 
@@ -116,7 +135,7 @@ Als je voor een component container queries gebruikt kan je de layout laten aanp
 > [...] many designs have common components that change layout depending on the available width of their container. This may not always relate to the size of the viewport, but instead, relate to where in the layout the component is placed.
 — MDN - CSS Container Queries https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Container_Queries
 
-![](the-new-responsive-container-query-button.jpg)<br>
+<img width="896" alt="" src="https://github.com/user-attachments/assets/c693996e-493e-4732-9dfa-74e0236b8188" />   
 _Een button component 'add to cart' wordt op verschillende plekken gebruikt in een website. Het label past zich aan aan de hoeveelheid ruimte - [Responsive Icon Demo Mariam Suzanne](https://codepen.io/miriamsuzanne/pen/RwQmmrw)_
 
 
