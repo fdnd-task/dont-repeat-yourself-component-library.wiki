@@ -145,26 +145,26 @@ Maak een issue aan zodat je hier later mee verder kan. Documenteer je onderzoek 
 Behalve media queries bestaan er Container queries in CSS. CSS Container Queries (Size) zijn [baseline](https://caniuse.com/css-container-queries) sinds 2023. 
 
 > Container queries are like media queries but different. With media queries, you can adjust CSS based on the viewport width (or height etc.). But with container queries, you can adjust the CSS based on the width of a given container.   
-- [Container Queries in Svelte using Svelte Actions - Jannik Wempe](https://dev.to/jannikwempe/container-queries-in-svelte-using-svelte-actions-33ga)
+— [Container Queries in Svelte using Svelte Actions - Jannik Wempe](https://dev.to/jannikwempe/container-queries-in-svelte-using-svelte-actions-33ga) 
+ 
 
 Als je voor een component container queries gebruikt kan je de layout laten aanpassen aan de beschikbare ruimte. Als je het component op verschillende plekken in een website gebruikt, past het zich vanzelf aan aan de beschikbare ruimte. Vet ... 
 
-> [...] many designs have common components that change layout depending on the available width of their container. This may not always relate to the size of the viewport, but instead, relate to where in the layout the component is placed.   
+> Many designs have common components that change layout depending on the available width of their container. This may not always relate to the size of the viewport, but instead, relate to where in the layout the component is placed.   
 — [CSS Container Queries - MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Container_Queries) 
 
-
+#### Button component
 Dit is een mooi voorbeeld van een [button component 'add to cart'](https://codepen.io/miriamsuzanne/pen/RwQmmrw), waarbij het label zich aanpast aan aan de hoeveelheid ruimte:
 
 <img width="700" alt="image" src="https://github.com/user-attachments/assets/4d00baf0-bfba-4bd0-b78b-fc1e51705f8e" />
 
 
 
-
+#### Card Component
 Met containers queries kan je dus dezelfde HTML anders tonen als er meer of minder ruimte beschikbaar is. 
 Bijvoorbeeld dit [planten _card_ component](https://codepen.io/una/pen/mdOgyVL) heeft dezelfde HTML markup, maar afhankelijk van waar de _card_ wordt gebruikt in de website ziet het component er anders uit:
 
 <img width="700" alt="image" src="https://github.com/user-attachments/assets/6694ea3a-031f-41af-93eb-5fea48116d77" />
-
 
 ```html
   <div class="product">
