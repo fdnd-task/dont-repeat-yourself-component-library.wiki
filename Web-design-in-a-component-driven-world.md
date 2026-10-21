@@ -102,11 +102,12 @@ In de level 5 _User preference media features_ kan je in CSS rekening houden met
 
 - prefers-reduced-motion
 - prefers-reduced-transparency
+- prefers-color-scheme
 - prefers-contrast
 - forced-colors
-- prefers-color-scheme
-- prefers-reduced-data
 - inverted-colors (color media features)
+- prefers-reduced-data
+
 
 <!--
 ### 👉 Opdracht Mediaqueries level 3,4 en 5
@@ -119,9 +120,9 @@ Ontwerp met je team een component voor verschillende _User preference media feat
 Lees eerst met je team het onderdeel 'Responsive to the user' op https://web.dev/articles/new-responsive#responsive_to_the_user
 
 Dupliceer het ontwerp van een van de componenten in Figma en maak variaties op je design voor 
-prefers-reduced-motion, prefers-contrast, prefers-color-scheme en inverted-colors. Zorg dat je ontwerp voldoet aan de instellingen van de gebruiker ... Maak een annotatie in je Figma waarin je de media-feature en het ontwerp uitlegt.
+prefers-reduced-motion, prefers-reduced-transparency, prefers-color-scheme, prefers-contrast en prefers-reduced-data. Zorg dat je ontwerp voldoet aan de instellingen van de gebruiker ... Maak een annotatie in je Figma waarin je de media-feature en het ontwerp uitlegt.
 
-Maak per variatie een breakdown, onderzoek hoe je de media feature in CSS goed kan gebruiken. 
+Maak per variatie een breakdown, onderzoek hoe je de media feature in CSS goed kan gebruiken, en hoe je je code PE kan bouwen. 
 
 ### 🕜 Hoe hiermee verder?
 Maak een issue aan zodat je hier later mee verder kan. Documenteer je onderzoek in het issue. 
