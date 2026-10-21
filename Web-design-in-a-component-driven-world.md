@@ -152,18 +152,39 @@ Als je voor een component container queries gebruikt kan je de layout laten aanp
 > [...] many designs have common components that change layout depending on the available width of their container. This may not always relate to the size of the viewport, but instead, relate to where in the layout the component is placed.
 — MDN - CSS Container Queries https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Container_Queries
 
-Dit is een mooi voorbeeld van een button component 'add to cart'. het wordt op verschillende plekken gebruikt in een website. Het label past zich aan aan de hoeveelheid ruimte - [Responsive Icon Demo Mariam Suzanne](https://codepen.io/miriamsuzanne/pen/RwQmmrw)_
+Dit is een mooi voorbeeld van een [button component 'add to cart'](https://codepen.io/miriamsuzanne/pen/RwQmmrw), waarbij het label zich aanpast aan aan de hoeveelheid ruimte:
 
 <img width="896" alt="" src="https://github.com/user-attachments/assets/c693996e-493e-4732-9dfa-74e0236b8188" />
 
 
+
+Met containers queries kan je dus dezelfde HTML anders tonen als er meer of minder ruimte beschikbaar is. 
+Bijvoorbeeld dit [planten _card_ component](https://codepen.io/una/pen/mdOgyVL) heeft dezelfde HTML markup, maar afhankelijk van waar de _card_ wordt gebruikt in de website ziet het component er anders uit:
+
+<img width="639" alt="image" src="https://github.com/user-attachments/assets/7fd35166-820f-4b0b-955a-a68276647670" />
+
+```html
+  <div class="product">
+    <div class="product-container">
+      <figure><img src="https://www.ikea.com/us/en/images/products/fejka-artificial-potted-plant-indoor-outdoor-monstera__0614197_PE686822_S5.JPG?f=xs" />
+      </figure>
+      <div>
+        <h3>Monstera</h3>
+        <span class="price">$32.99</span>
+        <p>This plant is a very good one. There is a product description that talks about plant care and other details here.
+        </p>
+        <button>Add to Cart</button>
+      </div>
+    </div>
+  </div>
+```
 
 
 ### Opdracht 👉 Component in detail ontwerpen en bouwen met container queries
 
 Bekijk met je team de voorbeeld video met de planten in het onderdeel 'Responsive to the container' op https://web.dev/articles/new-responsive#responsive_to_the_container
 
-Werk je eigen component in detail uit in Figma. Hou er rekening mee dat het component op verschillende plekken in de website gebruikt kan worden. Neem als voorbeeld de button uitwerking van de [Responsive Icon Demo](https://codepen.io/miriamsuzanne/pen/RwQmmrw)
+Werk je eigen component in detail uit in Figma. Hou er rekening mee dat het component op verschillende plekken in de website gebruikt kan worden. 
 
 Maak een breakdown met breakpoints, onderzoek en noteer hoe je het component met container queries kan bouwen. 
 
@@ -184,6 +205,7 @@ Maak een bijpassend issue, verzamel je schetsen en onderzoek.
 
 ### Bronnen
 - [Responsive Icon Demo - Miriam Suzanne](https://codepen.io/miriamsuzanne/pen/RwQmmrw)
+- [Responsive Component Demo — Una Kravets](https://codepen.io/una/pen/mdOgyVL)
 - [CSS 2025 Container queries and style queries in real projects](https://medium.com/@vyakymenko/css-2025-container-queries-and-style-queries-in-real-projects-c38af5a13aa2)
 <!-- - [An Interactive Guide to CSS Container Queries](https://ishadeed.com/article/css-container-query-guide/) -->
 <!-- - [A Friendly Introduction to Container Queries - Josh Comeau](https://www.joshwcomeau.com/css/container-queries-introduction/) -->
