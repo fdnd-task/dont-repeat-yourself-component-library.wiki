@@ -18,7 +18,7 @@ Sinds Ethan Marcotte in 2010 de term Responsive Web Design bedacht, zijn er in C
 
 Met CSS kan je ook steeds beter rekening houden met gebruikersinstellingen van het apparaat zoals light/dark modes, wel of geen animaties of high contrast. Je kan websites maken die zich aanpassen aan de gebruiker.
 
-<img width="1280" alt="" src="https://github.com/user-attachments/assets/89a3d58d-3a22-4e22-b55b-72227e8e97f2" />
+<img width="800" alt="" src="https://github.com/user-attachments/assets/89a3d58d-3a22-4e22-b55b-72227e8e97f2" />
  
 _Responsive design betekent dat je rekening houdt met de viewpoort, met afwijkende schermen, én met gebruikerinstellingen._
 
@@ -144,24 +144,26 @@ Maak een issue aan zodat je hier later mee verder kan. Documenteer je onderzoek 
 
 Behalve media queries bestaan er Container queries in CSS. CSS Container Queries (Size) zijn [baseline](https://caniuse.com/css-container-queries) sinds 2023. 
 
-> Container queries are like media queries but different. With media queries, you can adjust CSS based on the viewport width (or height etc.). But with container queries, you can adjust the CSS based on the width of a given container.
-https://dev.to/jannikwempe/container-queries-in-svelte-using-svelte-actions-33ga
+> Container queries are like media queries but different. With media queries, you can adjust CSS based on the viewport width (or height etc.). But with container queries, you can adjust the CSS based on the width of a given container.     
+- https://dev.to/jannikwempe/container-queries-in-svelte-using-svelte-actions-33ga
 
 Als je voor een component container queries gebruikt kan je de layout laten aanpassen aan de beschikbare ruimte. Als je het component op verschillende plekken in een website gebruikt, past het zich vanzelf aan aan de beschikbare ruimte. Vet ... 
 
-> [...] many designs have common components that change layout depending on the available width of their container. This may not always relate to the size of the viewport, but instead, relate to where in the layout the component is placed.
+> [...] many designs have common components that change layout depending on the available width of their container. This may not always relate to the size of the viewport, but instead, relate to where in the layout the component is placed.   
 — MDN - CSS Container Queries https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Container_Queries
 
 Dit is een mooi voorbeeld van een [button component 'add to cart'](https://codepen.io/miriamsuzanne/pen/RwQmmrw), waarbij het label zich aanpast aan aan de hoeveelheid ruimte:
 
-<img width="896" alt="" src="https://github.com/user-attachments/assets/c693996e-493e-4732-9dfa-74e0236b8188" />
+<img width="700" alt="image" src="https://github.com/user-attachments/assets/4d00baf0-bfba-4bd0-b78b-fc1e51705f8e" />
+
 
 
 
 Met containers queries kan je dus dezelfde HTML anders tonen als er meer of minder ruimte beschikbaar is. 
 Bijvoorbeeld dit [planten _card_ component](https://codepen.io/una/pen/mdOgyVL) heeft dezelfde HTML markup, maar afhankelijk van waar de _card_ wordt gebruikt in de website ziet het component er anders uit:
 
-<img width="639" alt="image" src="https://github.com/user-attachments/assets/7fd35166-820f-4b0b-955a-a68276647670" />
+<img width="700" alt="image" src="https://github.com/user-attachments/assets/6694ea3a-031f-41af-93eb-5fea48116d77" />
+
 
 ```html
   <div class="product">
