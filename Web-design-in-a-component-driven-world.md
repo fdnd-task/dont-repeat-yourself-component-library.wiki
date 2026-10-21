@@ -120,7 +120,7 @@ Ontwerp met je team een component voor verschillende _User preference media feat
 Lees eerst met je team het onderdeel 'Responsive to the user' op https://web.dev/articles/new-responsive#responsive_to_the_user
 
 Dupliceer het ontwerp van een van de componenten in Figma en maak variaties op je design voor 
-prefers-reduced-motion, prefers-reduced-transparency, prefers-color-scheme, prefers-contrast en prefers-reduced-data. Zorg dat je ontwerp voldoet aan de instellingen van de gebruiker ... Maak een annotatie in je Figma waarin je de media-feature en het ontwerp uitlegt. Gebruik de bijhorende bronnen (hieronder). 
+prefers-reduced-motion, prefers-reduced-transparency, prefers-color-scheme, prefers-contrast (💪) en prefers-reduced-data (💪). Zorg dat je ontwerp voldoet aan de instellingen van de gebruiker ... Maak een annotatie in je Figma waarin je de media-feature en het ontwerp uitlegt. Gebruik de bijhorende bronnen (hieronder). 
 
 Maak per variatie een breakdown, onderzoek hoe je de media feature in CSS goed kan gebruiken, en bespreek met je team hoe je de code PE kan bouwen. 
 
