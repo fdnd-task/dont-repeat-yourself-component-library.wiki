@@ -44,7 +44,7 @@ _Responsive to the Form Factor_ betekent dat een website zich aanpast aan de vor
 
 _Design prototype voor de Samsug S Fold_
 
-Om hier layouts voor te maken zijn _Viewport Segments API_ bedacht. Dit is nog in de experimentele fase, nog niet alle moderne browsers ondersteunen dit.  dit komt eraan! https://developer.mozilla.org/en-US/docs/Web/API/Viewport_segments_API
+Om hier layouts voor te maken zijn _Viewport Segments API_ bedacht. Dit is nog in de experimentele fase, nog niet alle moderne browsers ondersteunen dit. Dit komt eraan! https://developer.mozilla.org/en-US/docs/Web/API/Viewport_segments_API/Using
 ```css
 /* Segments are laid out horizontally. */
 @media (horizontal-viewport-segments: 2) {
