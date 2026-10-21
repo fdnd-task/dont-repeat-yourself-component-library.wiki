@@ -142,7 +142,7 @@ Maak een issue aan zodat je hier later mee verder kan. Documenteer je onderzoek 
 
 ## Responsive to the Container
 
-Behalve media queries bestaan er tegenwoordig Container queries in CSS. 
+Behalve media queries bestaan er Container queries in CSS. CSS Container Queries (Size) zijn [baseline](https://caniuse.com/css-container-queries) sinds 2023. 
 
 > Container queries are like media queries but different. With media queries, you can adjust CSS based on the viewport width (or height etc.). But with container queries, you can adjust the CSS based on the width of a given container.
 https://dev.to/jannikwempe/container-queries-in-svelte-using-svelte-actions-33ga
@@ -152,9 +152,11 @@ Als je voor een component container queries gebruikt kan je de layout laten aanp
 > [...] many designs have common components that change layout depending on the available width of their container. This may not always relate to the size of the viewport, but instead, relate to where in the layout the component is placed.
 — MDN - CSS Container Queries https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Container_Queries
 
+Dit is een mooi voorbeeld van een button component 'add to cart'. het wordt op verschillende plekken gebruikt in een website. Het label past zich aan aan de hoeveelheid ruimte - [Responsive Icon Demo Mariam Suzanne](https://codepen.io/miriamsuzanne/pen/RwQmmrw)_
+
 <img width="896" alt="" src="https://github.com/user-attachments/assets/c693996e-493e-4732-9dfa-74e0236b8188" />
 
-_Een button component 'add to cart' wordt op verschillende plekken gebruikt in een website. Het label past zich aan aan de hoeveelheid ruimte - [Responsive Icon Demo Mariam Suzanne](https://codepen.io/miriamsuzanne/pen/RwQmmrw)_
+
 
 
 ### Opdracht 👉 Component in detail ontwerpen en bouwen met container queries
