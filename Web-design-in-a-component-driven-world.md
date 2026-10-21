@@ -122,7 +122,7 @@ Lees eerst met je team het onderdeel 'Responsive to the user' op https://web.dev
 Dupliceer het ontwerp van een van de componenten in Figma en breidt het ontwerp uit voor 
 prefers-reduced-motion, prefers-reduced-transparency, prefers-color-scheme, prefers-contrast/forced-colors 💪, en prefers-reduced-data 💪. Zorg dat je ontwerp voldoet aan de instellingen van de gebruiker ... Gebruik de bijhorende bronnen (hieronder). 
 
-Maak per variatie een breakdown, onderzoek hoe je de media feature in CSS goed kan gebruiken, en bespreek met je team hoe je de code PE kan bouwen, en maak code afspraken. Misschien moeten jullie de afspraken en code conventies aanpassen. 
+Maak daarna een breakdown en onderzoek hoe je de media feature in CSS goed kan gebruiken. Bedenk met je team hoe je de code PE kan bouwen, en maak code afspraken. Misschien moeten jullie hierna de afspraken en code conventies aanpassen. 
 
 #### Bronnen voor het ontwerpen en bouwen van User preference media feature
 - [prefers-reduced-motion: Sometimes less movement is more](https://web.dev/articles/prefers-reduced-motion)
