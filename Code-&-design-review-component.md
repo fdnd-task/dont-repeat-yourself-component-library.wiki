@@ -42,12 +42,14 @@ Laat om de beurt je ontwerp en de code zien voor het responsive ontwerp dat je h
 2. Laat het ontwerp in Figma zien, met de breakdownschets en breakpoints.
 3. Bespreek (en test) de container queries en code van het component. Schrijf feedback in het issue.
 
+### Component library
+
+Bekijk met hetzelfde drietal de indeling van de component library van een ander projectteam (dus niet van een van de leden aan tafel). Vind je de indeling logisch? Is Atomic Design aangehouden? Wat kan er beter? Geef jouw commentaar in de vorm van issues die je inschiet op de repository van het andere team.
 
 ## Hoe nu verder?
 Verwerk de feedback die je hebt gekregen in issues. Check in hoeverre de feedback overeenkomt met de [FDND Agency conventions](https://docs.fdnd.nl/conventies.html).
 
 Als je de feedback hebt verwerkt voor het eerste component, kun je verder werken aan het volgende component. Je werkt met je team aan een component library voor de opdrachtgever met meerdere waardevolle componenten.
-
 
 ## 👩🏽‍💻 Zelfstudieopdracht: Code Conventions, The New Responsive
 Pas aan de hand van de FDND Agency conventions voor [The New Responsive](https://docs.fdnd.nl/conventies.html#the-new-responsive) je bevindingen uit deze workshop toe in de leertaak. Met ander woorden; zorg ervoor dat jou code voldoet aan deze conventions. Hiermee werk je aan de **R** van **RAPPE** componenten.
