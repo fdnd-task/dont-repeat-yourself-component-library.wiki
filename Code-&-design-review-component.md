@@ -1,15 +1,11 @@
 # Don't Repeat Yourself - Component Library
 
 ## Code & Design review - Component
-
+<!--
 Jullie zijn voor de website van de opdrachtgever een component library aan het ontwerpen en maken. 
 Een component library zorgt voor herbruikbaarheid, consistentie en schaalbaarheid binnen projecten.
 
 Deze sprint ben je begonnen met het ontwerpen en bouwen van het eerste component. 
-
-<!-- 
-Intro over componenten en wat we verwachten dat ze nu hebben (of stok achter deur wat ze nu zouden moeten hebben) 
--->
 
 ### Aanpak
 
@@ -41,9 +37,6 @@ Verwerk de feedback die je hebt gekregen in issues. Check in hoeverre de feedbac
 
 Als je de feedback hebt verwerkt voor het eerste component, kun je verder werken aan het volgende component. Je werkt met je team aan een component library voor de opdrachtgever met meerdere waardevolle componenten.
 
-
-
-<!--
 
 ## 👩🏽‍💻 Zelfstudieopdracht: Code Conventions, The New Responsive
 Pas aan de hand van de FDND Agency conventions voor [The New Responsive](https://docs.fdnd.nl/conventies.html#the-new-responsive) je bevindingen uit deze workshop toe in de leertaak. Met ander woorden; zorg ervoor dat jou code voldoet aan deze conventions. Hiermee werk je aan de **R** van **RAPPE** componenten.
