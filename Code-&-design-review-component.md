@@ -9,7 +9,7 @@ Deze sprint ben je begonnen met het ontwerpen en bouwen van het eerste component
 
 ### Aanpak
 
-We beginnen vandaag met het bepalen welke CSS global is, en dus als los CSS bestand in je ```#lib``` thuis hoort, en welke CSS local is voor jouw componenten. Daarna ga je in een groepje van 3 naar elkaars component kijken. Als je feedback hebt gekregen kan je deze verwerken en verder met een volgend component. 
+We beginnen vandaag met het bepalen welke CSS global is, en dus als los CSS bestand in je ```#lib``` thuis hoort, en welke CSS local is voor jouw componenten. Daarna ga je in een groepje van 3 naar elkaars component kijken. Julie bekijken ook de globale component library van een ander team en geven feedback op de structuur. Als je klaar bent en feedback hebt gekregen dan kan je deze verwerken of verder gaan met een volgend component.
 
 ### Global CSS vs Component CSS
 
