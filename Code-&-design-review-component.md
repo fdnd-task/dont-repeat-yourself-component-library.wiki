@@ -1,7 +1,7 @@
 # Don't Repeat Yourself - Component Library
 
 ## Code & Design review - Component
-<!--
+
 Jullie zijn voor de website van de opdrachtgever een component library aan het ontwerpen en maken. 
 Een component library zorgt voor herbruikbaarheid, consistentie en schaalbaarheid binnen projecten.
 
@@ -9,11 +9,7 @@ Deze sprint ben je begonnen met het ontwerpen en bouwen van het eerste component
 
 ### Aanpak
 
-Vandaag ga je in een groepje van 3 naar elkaars component kijken. Als je feedback hebt gekregen kan je deze verwerken en verder met een volgend component. 
-
-Maak een groepje van 3 met studenten uit een ander team. Ga dit keer samenwerken met studenten waar je niet vaak mee samenwerkt, daar leer je van ...
-
-Bespreek eerst hoe je verschillende _User preference media features_ hebt ontworpen en in code gemaakt en laat daarna zien hoe je de container queries hebt toegepast.
+We beginnen vandaag met het bepalen welke CSS global is, en dus als los CSS bestand in je ```#lib``` thuis hoort, en welke CSS local is voor jouw componenten. Daarna ga je in een groepje van 3 naar elkaars component kijken. Als je feedback hebt gekregen kan je deze verwerken en verder met een volgend component. 
 
 ### Global CSS vs Component CSS
 
@@ -26,7 +22,7 @@ Doe dit met je team.
 1. Doe eens een search of vraag een LLM wat thuis hoort in de global CSS, schrijf dit op het bord.
 2. Loop met je team door de componenten, bekijk welke styling daar naar de global css verhuist kan worden.
 
-## User preference media features
+### User preference media features
 
 Jullie presenteren om de beurt het ontwerp en de code en geven elkaar feedback: 
 
@@ -34,7 +30,11 @@ Jullie presenteren om de beurt het ontwerp en de code en geven elkaar feedback:
 2. Laat je Figma ontwerp zien met de variaties en breakdown
 3. Bespreek de code voor de _User preference media features_ en test het in de browser. Schrijf tips en tops in het issue. 
 
-## Container queries (en meer)
+### Container queries (en meer)
+
+Maak een groepje van 3 met studenten, elk uit een ander team. Ga dit keer samenwerken met studenten waar je niet vaak mee samenwerkt, daar leer je van ...
+
+Bespreek eerst hoe je verschillende _User preference media features_ hebt ontworpen en in code gemaakt en laat daarna zien hoe je de container queries hebt toegepast.
 
 Laat om de beurt je ontwerp en de code zien voor het responsive ontwerp dat je hebt gemaakt met container queries. 
 
@@ -56,5 +56,3 @@ Pas aan de hand van de FDND Agency conventions voor [The New Responsive](https:/
 Kies een complex component (bijvoorbeeld een __filter__ of __carrousel__ uit jouw opdracht voor de opdrachtgever en maak deze, tot in de kleinste details responsive. 
 
 🚨 Let op; dit is een zeer uitgebreide opdracht waar je buiten de lesuren mee bezig bent!
-
--->
