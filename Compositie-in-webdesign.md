@@ -6,6 +6,10 @@ Waarin je (meer) leert over compositie, layout en spacing
 
 ### Aanpak
 
+Compositie is hoe de verschillende elementen op de pagina of component staan, hoe groot ze zijn en waar ze staan. Met een compositie kan je je gebruiker helpen om belangrijke informatie te vinden en te verwerken. 
+
+In deze workshop ga je eerst leren over _flow_ van een compositie, daarna ga je meer leren over het ontwerpen van componenten. 
+ 
 <!--
 Layout & compositie hele website, daarna component/card design.
 Micro - macro layout.
@@ -21,25 +25,20 @@ Macro layout: Uitleg over Flow met voorbeelden
 Flow, oog bewegingen. (Heat map Onderzoek laten zien?) hoe test je dit?
 
 Leren op bestaande website, daarna toepassen leertaak en feedback halen.
-
 -->
 
-<!--
+De _fLow_ van je website bepaalt waar de gebruiker naar kijkt. Of ... met de _fLow_ bepaal jij waar de gebruiker naar kijkt. 
 
 > Flow is about movement and direction, and leading the eye from one part of a composition to another. You create flow through a combination of visual weight and visual direction. 
 
+Met behulp van visuele hiërarchie bepaald je welke elementen belangrijk zijn en kan je het oog van de gebruiker leiden naar verschillende onderdelen van je website. 
 
-Spotify.design
-Deze website heeft een duidelijke “visual direction”
-Van de tekst naar het beeld naar de scroll down met pijltje
 
-Wat valt op en waarom: 
-Visuele hierarchie: Wit ruimte op de belangrijkdte tekst, 
+De website van Spotify.design heeft een duidelijke flow. Van de tekst, naar het beeld,  naar de scroll down met pijltje. Door gebruik te maken van 'witruimte', door de tekst veel ruimte te geven, valt het op en geef je de tekst visuele hiërarchie zodat hier eerst naar gekeken wordt: 
+
 <img width="720" alt="" src="https://github.com/user-attachments/assets/051e4a4c-b421-41f4-8c8c-2290d9f8a70b" />
 
-
-Formulier: 
-Visual direction: Volg de pijl ..
+Op deze pagina begin je met de grote witte tekst te lezen, en wordt je geholpen met het invullen van het formulier door de pijl. Zoiets heet _visual direction_: 
 
 <img width="720" alt="" src="https://github.com/user-attachments/assets/5b4171f6-57eb-4d3a-a7c3-3e0fadb09480" />
 
