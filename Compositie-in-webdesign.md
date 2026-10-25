@@ -37,14 +37,13 @@ Visuele hiërarchie kun je op verschillende manieren bereiken, zoals:
 - Animatie
 
 
-De website van Spotify.design heeft een duidelijke flow. Van de tekst, naar het beeld,  naar de scroll down met pijltje. Door gebruik te maken van 'witruimte', door de tekst veel ruimte te geven, valt het op en geef je de tekst visuele hiërarchie zodat hier eerst naar gekeken wordt: 
+De website van Spotify.design heeft een duidelijke flow. Van de tekst, naar het beeld,  naar het pijltje met het 'scroll down' label. Door gebruik te maken van 'witruimte', door de tekst veel marge te geven, valt het op en krijgt de tekst visuele hiërarchie zodat hier eerst naar gekeken wordt: 
 
 <img width="720" alt="" src="https://github.com/user-attachments/assets/051e4a4c-b421-41f4-8c8c-2290d9f8a70b" />
 
 Op deze pagina begin je met de grote witte tekst te lezen, en wordt je geholpen met het invullen van het formulier door de pijl. Zoiets heet _visual direction_: 
 
 <img width="720" alt="" src="https://github.com/user-attachments/assets/5b4171f6-57eb-4d3a-a7c3-3e0fadb09480" />
-
 
 
 ### Visual Direction
@@ -58,24 +57,66 @@ De _visual direction_ van de kunst-pagina van de New York Times website, gaat va
 <img width="720" alt="" src="https://github.com/user-attachments/assets/66e5b39b-1124-4cd1-8489-d56909304161" />
 
 
-
-
 ### Focal point
+_Focal points_ zijn de belangrijke elementen in je ontwerp waar het oog van de gebruiker op valt. 
+
+Het belangrijkste _focal point_, met de grootste visual hiërarchie heet het _dominant_ element. Hier begint je ontwerp, het verhaal dat je wil vertellen, 
 
 > The dominant element is noticed first and sets the context for what’s seen next. It should emphasize your most important information, because it might be the only thing anyone will see. Whatever message you want people to take away should be clearly communicated in or near your dominant element.
 
-Dominance 
-Gestalt
+
+Hieronder zijn de rode vierkanten de _focal points_, ze vallen op door hun kleur. De grote rode cirkel is het dominant element, het valt op omdat het rood is, groot en een andere vorm heeft:
+
+<img width="500" alt="" src="https://github.com/user-attachments/assets/42f75928-56b0-44e9-bad9-2b3ba2479c0d" />
+
+
+### Hoe lezen mensen online? 
+
+Gebruikers scannen webpagina's. 
+
+Met eye-tracking kan je onderzoeken waar gebruikers naar kijken op een website. Eye-tracking laat precies zien waar mensen naar kijken wanneer ze een website bezoeken. Het is als een kaart die elementen tonen die de meeste aandacht trekken.
+
+Dit voorbeeld toont hoe een gebruiker een _search result page_ scant. Het _Love-at-First-Sight Gaze Pattern_:
+
+<img width="700" alt="" src="https://github.com/user-attachments/assets/a8030887-c0a5-4376-b933-37581a3e9990" />
+
+
+Duidelijke visuele hiërachie, met focal points, headings als aanwijzingen en signalen, en consistente structuur helpt de gebruiker de informatie beter te begrijpen. 
+
+
+Deze _heatmap_ toont hoe gebruikers een pagina scannen. Duidelijke aanwijzingen voor interactie helpen hoe gebruikers webpagina’s verwerken en begrijpen:
+<img width="700" alt="" src="https://github.com/user-attachments/assets/ad48d17d-fb2d-40b9-ac93-873bbaf71fa8" />
+
 
 
 ### Opdracht
+<!--
 one primary action per screen/viewport/section
 visual direction per viewport
 Squinch test visuele hiërarchie/grouping/wit ruimte/spacing
+-->
+
+Bekijk met je tafel een aantal pagina's die jullie hebben gemaakt voor de opdrachtgever. 
+
+Teken de pagina als wireframe en noteer wat de _visuele direction_ is en op welke manier visuele hiërarchie is gebruikt. 
+
+Als de visuele direction overeenkomt met de belangrijkste functie van de pagina, dan zit je goed met je ontwerp. Als de _visuele direction_ onduidelijk is maak dan een issue voor een redesign. 
 
 
 
 
+### Bronnen 
+- [Design Principles: Compositional Flow And Rhythm](https://www.smashingmagazine.com/2015/04/design-principles-compositional-flow-and-rhythm/)
+- [Design Principles: Dominance, Focal Points And Hierarchy](https://www.smashingmagazine.com/2015/02/design-principles-dominance-focal-points-hierarchy/)
+- [https://www.nngroup.com/articles/how-people-read-online/](https://www.nngroup.com/articles/how-people-read-online/)
+
+<!--
+- [The Love-at-First-Sight Gaze Pattern on Search-Results Pages](https://www.nngroup.com/articles/love-at-first-sight-pattern/)
+- [The Pinball Pattern of Scanning Search Results Pages](https://www.nngroup.com/videos/pinball-pattern/?lm=love-first-sight-eyetracking&pt=youtubevideo)
+- [The Lawn Mower Eyetracking Pattern for Scanning Comparison Tables](https://www.nngroup.com/articles/lawn-mower-pattern/)
+- [The Layer-Cake Pattern of Scanning Content on the Web](https://www.nngroup.com/articles/layer-cake-pattern-scanning/)
+- [Flat UI Elements Attract Less Attention and Cause Uncertainty](https://www.nngroup.com/articles/flat-ui-less-attention-cause-uncertainty/)
+-->
 
 
 ## Layout & spacing
@@ -103,8 +144,6 @@ Met een opdracht
 
 
 Visual direction in components
-
-
 
 
 -->
