@@ -14,7 +14,7 @@ Leren op bestaande website, daarna toepassen leertaak en feedback halen.
 -->
 
 
-## FLow
+## Flow
 <!-- 
 Macro layout: Uitleg over Flow met voorbeelden 
 
