@@ -87,7 +87,15 @@ Tips & tricks. Set regels waarmee je je component kan reviewen.
 Zoals consistentie. do's-dont voorbeelden in de slides, in deze tekst een set aan regels en bronnen 
 (Design conventie)
 
+Cognitive load
+Containers
 Grouping
+Proximity
+Simularity
+Continuity
+Clutter
+Spacing/white space
+
 
 Spacing systeem.
 Met een opdracht
