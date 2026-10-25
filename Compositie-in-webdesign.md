@@ -16,7 +16,7 @@ Leren op bestaande website, daarna toepassen leertaak en feedback halen.
 
 ## FLow
 <!-- 
-Uitleg over Flow met voorbeelden 
+Macro layout: Uitleg over Flow met voorbeelden 
 
 Flow, oog bewegingen. (Heat map Onderzoek laten zien?) hoe test je dit?
 
@@ -26,9 +26,8 @@ Leren op bestaande website, daarna toepassen leertaak en feedback halen.
 
 <!--
 
-Flow is about movement and direction, and leading the eye from one part of a composition to another. You create flow through a combination of visual weight and visual direction. 
+> Flow is about movement and direction, and leading the eye from one part of a composition to another. You create flow through a combination of visual weight and visual direction. 
 
-If visual weight is about attracting the eye to a particular location, then visual direction is about leading the eye to the next location.
 
 Spotify.design
 Deze website heeft een duidelijke “visual direction”
@@ -46,7 +45,11 @@ Visual direction: Volg de pijl ..
 
 
 
-## Visual Direction
+### Visual Direction
+
+> If visual weight is about attracting the eye to a particular location, then visual direction is about leading the eye to the next location.
+
+
 Visuele hierarchie = visual weight
 
 Visual direction is about attracting the eye to a particular location
@@ -56,7 +59,21 @@ Visual weight is a measure of the force that an element exerts to attract the ey
 
 Modular scale en visuele hierarchie
 
+
+### Focal point
+
+> The dominant element is noticed first and sets the context for what’s seen next. It should emphasize your most important information, because it might be the only thing anyone will see. Whatever message you want people to take away should be clearly communicated in or near your dominant element.
+
+Dominance 
+Gestalt
+
+
+### Opdracht
+one primary action per screen/viewport/section
+visual direction per viewport
 Squinch test visuele hiërarchie/grouping/wit ruimte/spacing
+
+
 
 -->
 
@@ -70,9 +87,17 @@ Tips & tricks. Set regels waarmee je je component kan reviewen.
 Zoals consistentie. do's-dont voorbeelden in de slides, in deze tekst een set aan regels en bronnen 
 (Design conventie)
 
+Grouping
 
 Spacing systeem.
 Met een opdracht
+
+
+
+Visual direction in components
+
+
+
 
 -->
 
@@ -80,5 +105,8 @@ Met een opdracht
 <!--
 
 Spacing system ui boekje
+
+### Opdracht Spacing system toepassen
+
 
 -->
