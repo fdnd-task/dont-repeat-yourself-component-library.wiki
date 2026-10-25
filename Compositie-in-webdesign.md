@@ -9,6 +9,8 @@ Waarin je (meer) leert over compositie, layout en spacing
 <!--
 Layout & compositie hele website, daarna component/card design.
 Micro - macro layout.
+Leren op bestaande website, daarna toepassen leertaak en feedback halen.
+
 -->
 
 
@@ -23,6 +25,7 @@ Leren op bestaande website, daarna toepassen leertaak en feedback halen.
 -->
 
 <!--
+
 Flow is about movement and direction, and leading the eye from one part of a composition to another. You create flow through a combination of visual weight and visual direction. 
 
 If visual weight is about attracting the eye to a particular location, then visual direction is about leading the eye to the next location.
@@ -53,8 +56,10 @@ Visual weight is a measure of the force that an element exerts to attract the ey
 
 Modular scale en visuele hierarchie
 
+Squinch test visuele hiërarchie/grouping/wit ruimte/spacing
 
 -->
+
 
 ## Layout & spacing
 <!-- 
@@ -62,10 +67,18 @@ Voorbeeld en tips en tricks
 
 Component card
 Tips & tricks. Set regels waarmee je je component kan reviewen.
+Zoals consistentie. do's-dont voorbeelden in de slides, in deze tekst een set aan regels en bronnen 
 (Design conventie)
-Consistentie
+
+
 Spacing systeem.
+Met een opdracht
 
 -->
 
 
+<!--
+
+Spacing system ui boekje
+
+-->
