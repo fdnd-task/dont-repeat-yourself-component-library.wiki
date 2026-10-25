@@ -43,10 +43,10 @@ Visual direction: Volg de pijl ..
 
 
 
-## Visual Weight
+## Visual Direction
 Visuele hierarchie = visual weight
 
-Visual weight is about attracting the eye to a particular location
+Visual direction is about attracting the eye to a particular location
 
 Visual weight is a measure of the force that an element exerts to attract the eye. Two-dimensional objects can attract attention. The more an element attracts the eye, the greater its visual weight.
 
