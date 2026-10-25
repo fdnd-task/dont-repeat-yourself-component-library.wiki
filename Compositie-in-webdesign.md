@@ -89,7 +89,7 @@ Deze _heatmap_ toont hoe gebruikers een pagina scannen. Duidelijke aanwijzingen 
 
 
 
-### Opdracht
+### Opdracht Flow 
 <!--
 one primary action per screen/viewport/section
 visual direction per viewport
@@ -98,9 +98,9 @@ Squinch test visuele hiërarchie/grouping/wit ruimte/spacing
 
 Bekijk met je tafel een aantal pagina's die jullie hebben gemaakt voor de opdrachtgever. 
 
-Teken de pagina als wireframe en noteer wat de _visuele direction_ is en op welke manier visuele hiërarchie is gebruikt. 
+Teken de pagina's als wireframe en noteer wat de _visual direction_ is, omcirkel de focal points, het dominant element, en geef aan op welke manier visuele hiërarchie is gebruikt. 
 
-Als de visuele direction overeenkomt met de belangrijkste functie van de pagina, dan zit je goed met je ontwerp. Als de _visuele direction_ onduidelijk is maak dan een issue voor een redesign. 
+Als de _visual direction_ overeenkomt met de belangrijkste functie van de pagina, dan zit je goed met je ontwerp. Als de _visuele direction_ onduidelijk is maak dan een issue voor een redesign. 
 
 
 
