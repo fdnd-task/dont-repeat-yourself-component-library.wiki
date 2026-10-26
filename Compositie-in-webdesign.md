@@ -163,10 +163,31 @@ Clutter
 ### Opdracht Spacing between interface elements
 Is de spacing van jullie website consistent doorgevoerd? 
 
-Adham Dannaway beschrijft in zijn boek 'Pracical UI' een _spacing system_ met een set aan _rules_ zodat je de ruimte tussen de 
+#### Set of predefined spacing options
+Adham Dannaway beschrijft in zijn boek 'Pracical UI' een _spacing system_ met een set regels zodat de ruimtes tussen de verschillende onderdelen van je website consistent zijn. 
+
+Dit is een voorbeeld systeem waarvoor XS spacing `8px` gebruikt wordt, en voor XXL spacing `80px`. 
+<img width="500" alt="" src="https://github.com/user-attachments/assets/596e824d-8a7f-47de-bb6d-4159747ecaf0" />
+
+##### Dat ziet er dan zo uit. 
+
+XS wordt gebruikt voor de witruimte tussen titels en teksten in _cards_:   
+<img width="500" alt="" src="https://github.com/user-attachments/assets/7f11cb6b-5bb2-4beb-aa74-ad44a0cb0ebb" />
+
+M wordt gebruikt voor padding in _cards_ en witruimte tussen elementen in de top section:   
+<img width="500" height="657" alt="image" src="https://github.com/user-attachments/assets/810d3d02-89bf-468c-ab3c-164e77e88440" />
+
+L wordt gebruikt voor witruimte tussen de navigatie links en de _cards_:   
+<img width="500" height="660" alt="image" src="https://github.com/user-attachments/assets/ab08bd65-becd-4a36-87a8-3dd742aebe4b" />
+
+XL wordt gebruikt voor de witruimte tussen de verschillende onderdelen van de website:   
+<img width="500" height="655" alt="image" src="https://github.com/user-attachments/assets/d5575d7a-917e-4a54-a6f9-f2550fa14bbb" />
 
 
-Zet voor je opdracht een systeem voor spacing op en verwerk dit in de styleguide. 
+
+#### Ontwerp een systeem voor spacing 
+
+Zet voor jullie opdracht een systeem voor spacing op en verwerk dit in jullie styleguide. 
 Bepaal welke onderdelen XS, S, M, L , XL spacing moeten hebben.
 
 
