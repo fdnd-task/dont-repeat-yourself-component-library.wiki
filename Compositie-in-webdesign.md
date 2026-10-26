@@ -1,7 +1,3 @@
-# Don't Repeat Yourself - Component Library
-
-## Compositie in Webdesign
-
 Waarin je (meer) leert over compositie, layout en spacing
 
 ### Aanpak
