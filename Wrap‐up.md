@@ -12,9 +12,8 @@ Het doel van deze workshop is niet alleen presenteren, maar kennis uitwisselen, 
 1. Team-presentaties (2 rondes)
 2. Feedback & inspiratie
 3. Korte code-aanpassing in eigen repo
-4. Voorbereiding sprint review
-5. Mentorschap
-6. Voorbereiding retrospect
+4. Mentorschap
+5. Voorbereiding retrospect
 
 ### 1. Presenteren
 
@@ -61,12 +60,7 @@ Toepassen van de inzichten op jullie eigen project.
 - Pas het samen (pair programming, 1 laptop) toe op jullie eigen codebase **vóór het einde van de workshop**
 - Review dit met een docent
 
-
-### 4. Voorbereiding Sprint review
-
-Als je dit nog niet klaar hebt ga dit dan nu heel snel doen!
-
-### 5. Mentor feedback
+### 4. Mentor feedback
 
 Veel mentoren hebben feedback gekregen van de eerstejaars. Jullie hebben zelf ook gereflecteerd op je rol als mentor. Vandaag gaan we dit samenvoegen. We gaan hiervoor een oefening uitvoeren, geïnspireerd op de *mesotesleer*, de leer van het juiste midden, van filosoof Aristoteles. 
 
@@ -107,7 +101,7 @@ Tekort ---------------------------- Teveel
 
 _Neem dit mee naar vrijdag, dan combineren we de feedback van de eerstejaars met de zelfreflectie die je nu hebt gemaakt._
 
-### 6. Voorbereiding Retrospect
+### 5. Voorbereiding Retrospect
 
 Voor vrijdag hebben jullie portflow bewijslast klaar om te mappen op indicatoren, inclusief STARR's. 
 
