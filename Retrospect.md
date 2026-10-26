@@ -24,9 +24,10 @@ We gaan samen de bewijslast in portflow mappen op de indicatoren.
 
 De reden dat we jullie de milestone hebben laten toevoegen is om betere inzichten te verkrijgen hoe een sprint verloop is.
 
-### Opdracht:
+### Opdracht: Velocity
+- Zoek online op wat Velocity betekent, schrijf dit op het bord
 - Achterhaal als team hoeveel story points je in Sprint 14 en sprint 15 hebt verzet, schrijf dit op het bord
-- Bekijk de burn up chart van sprint 15, wat valt je op. Schrijf dit op het bord.
+- Bekijk de burn up chart van sprint 15, teken die op het bord, wat valt je op. Schrijf dit op het bord.
 Extra: Voeg eens een milestone toe voor sprint 14 en vergelijk de twee sprints. 
 
 Voortaan ga je elke sprint milestones koppelen aan de issues. Dit wordt een standaard in je workflow.
