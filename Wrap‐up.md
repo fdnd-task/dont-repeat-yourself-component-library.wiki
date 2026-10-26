@@ -1,6 +1,6 @@
 # Don't Repeat Yourself - Component Library
 
-## WRAP-UP sprint 15
+## WRAP-UP
 
 Vandaag gaan jullie laten zien hoe jullie DRY hebben toegepast in jullie project — en leren van andere teams hoe zij hun code beter onderhoudbaar, herbruikbaar en overzichtelijk hebben gemaakt.
 
