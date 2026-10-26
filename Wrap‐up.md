@@ -105,6 +105,8 @@ Tekort ---------------------------- Teveel
 
 5. Formuleer verbeterpunten in je mentorschap om de gewenste positie te bereiken. Neem in je overweging de eerder voorgenomen verbeteringen mee.
 
+_Neem dit mee naar vrijdag, dan combineren we de feedback van de eerstejaars met de zelfreflectie die je nu hebt gemaakt._
+
 ### 6. Voorbereiding Retrospect
 
 Voor vrijdag hebben jullie portflow bewijslast klaar om te mappen op indicatoren, inclusief STARR's. 
