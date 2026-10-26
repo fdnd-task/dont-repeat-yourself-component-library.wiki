@@ -65,32 +65,36 @@ Met eye-tracking kan je onderzoeken waar gebruikers naar kijken op een website. 
 
 Dit voorbeeld toont hoe een gebruiker een _search result page_ scant. Het _Love-at-First-Sight Gaze Pattern_:
 
-<img width="700" alt="" src="https://github.com/user-attachments/assets/a8030887-c0a5-4376-b933-37581a3e9990" />
+<img width="720" alt="" src="https://github.com/user-attachments/assets/a8030887-c0a5-4376-b933-37581a3e9990" />
 
 
 Duidelijke visuele hiërachie, met focal points, headings als aanwijzingen en signalen, en consistente structuur helpt de gebruiker de informatie beter te begrijpen. 
 
 
 Deze _heatmap_ toont hoe gebruikers een pagina scannen. Duidelijke aanwijzingen voor interactie helpen hoe gebruikers webpagina’s verwerken en begrijpen:
-<img width="700" alt="" src="https://github.com/user-attachments/assets/ad48d17d-fb2d-40b9-ac93-873bbaf71fa8" />
+<img width="720" alt="" src="https://github.com/user-attachments/assets/ad48d17d-fb2d-40b9-ac93-873bbaf71fa8" />
 
 
 
 ### Opdracht Flow 
+
+Bekijk met je tafel een aantal pagina's die jullie hebben gemaakt voor de opdrachtgever. 
+
+#### Aanpak
+Bepaal eerst de visuele hiërarchie met de squint test, en schets de _visual direction_. 
+
 <!--
 one primary action per screen/viewport/section
 visual direction per viewport
 Squint test visuele hiërarchie/grouping/wit ruimte/spacing
 -->
 
-Bekijk met je tafel een aantal pagina's die jullie hebben gemaakt voor de opdrachtgever. 
-
 #### Visuele hiërarchie en Squint test
 Bepaal eerst de visuele hiërarchie van de betreffende viewport. Het is handig om je pagina op te delen in verschillende viewports en daar de flow te testen. De gebruiker ziet een pagina nooit in zijn geheel, maar scrollt door de pagina. 
 
 Een snelle en makkelijke manier om de visuele hiërarchie te testen is de Squint Test. Knijp met je ogen en kijk naar het ontwerp, je zou nu moeten zien wat de belangrijkste elementen zijn. Je kan de pagina ook blurren:
 
-<img width="700" alt="" src="https://github.com/user-attachments/assets/bbeb4cae-ca93-4e8a-b3d9-a0cfa3dd453c" />
+<img width="500" alt="" src="https://github.com/user-attachments/assets/bbeb4cae-ca93-4e8a-b3d9-a0cfa3dd453c" />
 
 
 #### Visual direction schetsen
@@ -119,7 +123,9 @@ Bronnen eyetracking onderzoeken
 
 ## Layout & spacing
 
-Tips en tricks van Visual direction in components kan je leren. Deze voorbeelden komen uit de boekjes [Practical UI](https://www.practical-ui.com) van Adham Dannaway, en [Refactoring UI](https://refactoringui.com) van Adam Wathan & Steve Schoger. 
+Tips en tricks voor _visual direction_ in components. 
+
+Deze voorbeelden komen uit de boekjes [Practical UI](https://www.practical-ui.com) van Adham Dannaway, en [Refactoring UI](https://refactoringui.com) van Adam Wathan & Steve Schoger. 
 
 - Start with too much white space, white space should be removed, not added
 - A large complex form is broken into smaller simpler steps to reduce Cognitive load
@@ -155,6 +161,13 @@ Clutter
 
 
 ### Opdracht Spacing between interface elements
+Is de spacing van jullie website consistent doorgevoerd? 
+
+Adham Dannaway beschrijft in zijn boek 'Pracical UI' een _spacing system_ met een set aan _rules_ zodat je de ruimte tussen de 
+
+
+Zet voor je opdracht een systeem voor spacing op en verwerk dit in de styleguide. 
+Bepaal welke onderdelen XS, S, M, L , XL spacing moeten hebben.
 
 
 
