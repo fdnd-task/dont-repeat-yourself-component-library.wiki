@@ -56,7 +56,7 @@ De _visual direction_ van de kunst-pagina van de New York Times website, gaat va
 ### Focal point
 _Focal points_ zijn de belangrijke elementen in je ontwerp waar het oog van de gebruiker op valt. 
 
-Het belangrijkste _focal point_, met de grootste visual hiërarchie heet het _dominant_ element. Hier begint je ontwerp, het verhaal dat je wil vertellen. 
+Het belangrijkste _focal point_, met de grootste visual hiërarchie heet het _dominant_ element. Hier 'begint' je ontwerp, het verhaal dat je wil vertellen. 
 
 > The dominant element is noticed first and sets the context for what’s seen next. It should emphasize your most important information, because it might be the only thing anyone will see. Whatever message you want people to take away should be clearly communicated in or near your dominant element. - [Design Principles: Dominance, Focal Points And Hierarchy](https://www.smashingmagazine.com/2015/02/design-principles-dominance-focal-points-hierarchy/#the-dominant-element)
 
@@ -96,7 +96,7 @@ Bekijk met je tafel een aantal pagina's die jullie hebben gemaakt voor de opdrac
 
 Teken de pagina's als wireframe en noteer wat de _visual direction_ is, omcirkel de focal points, het dominant element, en geef aan op welke manier visuele hiërarchie is gebruikt. 
 
-Als de _visual direction_ overeenkomt met de belangrijkste functie van de pagina, dan zit je goed met je ontwerp. Als de _visuele direction_ onduidelijk is maak dan een issue voor een redesign. 
+Als de _visual direction_ overeenkomt met de belangrijkste functie van de pagina en wat je wil 'vertellen', dan zit je goed met je ontwerp. Als de _visuele direction_ onduidelijk is maak dan een issue voor een redesign. 
 
 
 
