@@ -6,7 +6,7 @@ Waarin je (meer) leert over compositie, layout en spacing
 
 ### Aanpak
 
-Compositie is hoe de verschillende elementen op de pagina of component staan, hoe groot ze zijn en waar ze staan. Met een compositie kan je je gebruiker helpen om belangrijke informatie te vinden en te verwerken. 
+Compositie is hoe de verschillende elementen op de pagina of component staan, hoe groot ze zijn en waar ze staan. Met een goede compositie kan je je gebruiker helpen om belangrijke informatie te vinden en te verwerken. Met een slimme compositie kan je de ogen van de gebruiker leiden naar de belangrijke informatie!
 
 In deze workshop ga je eerst leren over _flow_ van een compositie, daarna ga je meer leren over het ontwerpen van componenten. 
  
