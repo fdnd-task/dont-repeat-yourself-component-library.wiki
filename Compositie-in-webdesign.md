@@ -23,13 +23,13 @@ Flow, oog bewegingen. (Heat map Onderzoek laten zien?) hoe test je dit?
 Leren op bestaande website, daarna toepassen leertaak en feedback halen.
 -->
 
-De _fLow_ van je website bepaalt waar de gebruiker naar kijkt. Of ... met de _fLow_ bepaal jij waar de gebruiker naar kijkt. 
+De _flow_ van je website bepaalt waar de gebruiker naar kijkt. Anders gezegd: met de _fLow_ bepaal jij waar de gebruiker naar kijkt. 
 
-> Flow is about movement and direction, and leading the eye from one part of a composition to another. You create flow through a combination of visual weight and visual direction. 
+> Flow is about movement and direction, and leading the eye from one part of a composition to another. You create flow through a combination of visual weight and visual direction. - [Design Principles: Compositional Flow And Rhythm](https://www.smashingmagazine.com/2015/04/design-principles-compositional-flow-and-rhythm/)
 
 Met behulp van visuele hiërarchie bepaald je welke elementen belangrijk zijn en kan je het oog van de gebruiker leiden naar verschillende onderdelen van je website. 
 
-Visuele hiërarchie kun je op verschillende manieren bereiken, zoals:
+Je weet al dat je visuele hiërarchie op verschillende manieren kan bereiken, zoals:
 - Grootte van elementen
 - Positie op het scherm
 - Witruime
@@ -37,7 +37,7 @@ Visuele hiërarchie kun je op verschillende manieren bereiken, zoals:
 - Animatie
 
 
-De website van Spotify.design heeft een duidelijke flow. Van de tekst, naar het beeld,  naar het pijltje met het 'scroll down' label. Door gebruik te maken van 'witruimte', door de tekst veel marge te geven, valt het op en krijgt de tekst visuele hiërarchie zodat hier eerst naar gekeken wordt: 
+De website van Spotify.design heeft een duidelijke flow. Van de tekst, naar het beeld, naar het pijltje met het 'scroll down' label. Door gebruik te maken van 'witruimte', door de tekst veel marge te geven, valt het op en krijgt de tekst visuele hiërarchie zodat hier eerst naar gekeken wordt: 
 
 <img width="720" alt="" src="https://github.com/user-attachments/assets/051e4a4c-b421-41f4-8c8c-2290d9f8a70b" />
 
