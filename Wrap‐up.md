@@ -13,6 +13,8 @@ Het doel van deze workshop is niet alleen presenteren, maar kennis uitwisselen, 
 2. Feedback & inspiratie
 3. Korte code-aanpassing in eigen repo
 4. Voorbereiding sprint review
+5. Mentorschap
+6. Voorbereiding retrospect
 
 ### 1. Presenteren
 
@@ -63,6 +65,56 @@ Toepassen van de inzichten op jullie eigen project.
 ### 4. Voorbereiding Sprint review
 
 Als je dit nog niet klaar hebt ga dit dan nu heel snel doen!
+
+### 5. Mentor feedback
+
+Veel mentoren hebben feedback gekregen van de eerstejaars. Jullie hebben zelf ook gereflecteerd op je rol als mentor. Vandaag gaan we dit samenvoegen. We gaan hiervoor een oefening uitvoeren, geïnspireerd op de *mesotesleer*, de leer van het juiste midden, van filosoof Aristoteles. 
+
+Arie schreef dat elke deugd, een handeling die ‘goed’ is, in het midden tussen twee ondeugden staat. De ondeugden beschrijven de uitersten van een tekort of teveel aan die deugd. De deugd moed staat bijvoorbeeld tussen lafheid en overmoed. 
+
+```
+Lafheid ----------- Moed ----------- Overmoed
+```
+
+Deugdelijk handelen, iets wat elk persoon in potentie kan doen, is gericht op het juiste midden. Dat juiste midden is situatieafhankelijk, dus het hangt van de context en de personen in kwestie af of je iets meer naar het tekort of het teveel beweegt binnen een bepaalde handeling. De *mesotesleer* kan vandaag de dag dienen als instrument om je eigen handelen te evalueren en wij gaan dat toepassen op het mentorschap bij FDND.
+
+**🛠️ Opdracht mentor feedback (30 minuten)**  
+
+1. Beschrijf bij elk van je taken als [mentor](https://github.com/fdnd-task/mentor/blob/main/docs/INSTRUCTIONS.md#werkwijze) de extremen van het "tekort" en "teveel" en maak hier een lijn van:
+
+```
+Tekort ---------------------------- Teveel
+```
+
+```
+- Je bent één keer per week aanwezig op het afgesproken moment
+- Je stapt actief op eerstejaars studenten af om ze te helpen
+- Je luistert, vat samen en vraagt door bij het helpen van studenten
+- Je bereidt de workshops voor en helpt de studenten bij de opdracht die ze krijgen
+- Je beantwoordt vragen over HTML, CSS en JS
+- Je doet code/design reviews op leertaken
+- Je geeft feedback in issues van eerstejaars
+- Optioneel: Als je het leuk vindt, mag je zelf een workshop of presentatie geven
+```
+
+2. Plaats jouw functioneren als mentor per taak op de lijn aan de hand van jouw eigen reflectie. Doe dit door een streepje op de lijn te zetten.
+
+3. Lees nu de feedback die je hebt gekregen van de eerstejaars. Bepaal per taak op basis van de ontvangen feedback de positie op de lijn waar mentees je zouden plaatsen, zet hier een duidelijke stip. NB: ook geen feedback is feedback over jouw rol als mentor!
+
+4. Bepaal per taak het punt waar je na volgende periode zou willen staan.
+
+5. Formuleer verbeterpunten in je mentorschap om de gewenste positie te bereiken. Neem in je overweging de eerder voorgenomen verbeteringen mee.
+
+### 6. Voorbereiding Retrospect
+
+Voor vrijdag hebben jullie portflow bewijslast klaar om te mappen op indicatoren, inclusief STARR's. 
+
+1. S15: Component as a building block
+2. S15: Code & Design Review W1
+3. S15: Composition in webdesign
+4. S15: Sprint review (na sprint review)
+5. S15: Mentorschap (komt vrijdag)
+6. S15: Retrospect (komt vrijdag)
 
 ### ✒️ Leervragen (learning journal)
 
