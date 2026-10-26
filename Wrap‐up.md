@@ -105,6 +105,8 @@ _Neem dit mee naar vrijdag, dan combineren we de feedback van de eerstejaars met
 
 Voor vrijdag hebben jullie portflow bewijslast klaar om te mappen op indicatoren, inclusief STARR's. 
 
+❗️ En hebben jullie aan alle issues waar je aan hebt gewerkt in sprint 15 de juiste milestone `sprint-15`. Dit is belangrijk om goed ingesteld te hebben voor vrijdag.
+
 1. S15: Component as a building block
 2. S15: Code & Design Review W1
 3. S15: Composition in webdesign
