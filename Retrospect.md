@@ -9,9 +9,10 @@ Terugkijken op de afgelopen 3 weken, wat heb je allemaal geleerd en wat kan je d
 Jullie hebben de sprint review achter de rug, dus nu is het tijd om te reflecteren op de samenwerking de afgelopen twee weken. Vandaag gaan jullie aan de slag met de volgende onderdelen:
 
 1. Mappen van bewijslast
-2. Refinement + Scrum workshop
+2. Scrum workshop + refinement
 3. Retrospect
 4. Living standards
+5. Checkout
 
 ## 1. Mappen van bewijslast (14:00)
 
