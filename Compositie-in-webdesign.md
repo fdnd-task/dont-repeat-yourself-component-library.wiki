@@ -60,9 +60,9 @@ De _visual direction_ van de kunst-pagina van de New York Times website, gaat va
 ### Focal point
 _Focal points_ zijn de belangrijke elementen in je ontwerp waar het oog van de gebruiker op valt. 
 
-Het belangrijkste _focal point_, met de grootste visual hiërarchie heet het _dominant_ element. Hier begint je ontwerp, het verhaal dat je wil vertellen, 
+Het belangrijkste _focal point_, met de grootste visual hiërarchie heet het _dominant_ element. Hier begint je ontwerp, het verhaal dat je wil vertellen. 
 
-> The dominant element is noticed first and sets the context for what’s seen next. It should emphasize your most important information, because it might be the only thing anyone will see. Whatever message you want people to take away should be clearly communicated in or near your dominant element.
+> The dominant element is noticed first and sets the context for what’s seen next. It should emphasize your most important information, because it might be the only thing anyone will see. Whatever message you want people to take away should be clearly communicated in or near your dominant element. - [Design Principles: Dominance, Focal Points And Hierarchy](https://www.smashingmagazine.com/2015/02/design-principles-dominance-focal-points-hierarchy/#the-dominant-element)
 
 
 Hieronder zijn de rode vierkanten de _focal points_, ze vallen op door hun kleur. De grote rode cirkel is het dominant element, het valt op omdat het rood is, groot en een andere vorm heeft:
