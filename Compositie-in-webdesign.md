@@ -167,6 +167,7 @@ Is de spacing van jullie website consistent doorgevoerd?
 Adham Dannaway beschrijft in zijn boek 'Pracical UI' een _spacing system_ met een set regels zodat de ruimtes tussen de verschillende onderdelen van je website consistent zijn. 
 
 Dit is een voorbeeld systeem waarvoor XS spacing `8px` gebruikt wordt, en voor XXL spacing `80px`. 
+
 <img width="500" alt="" src="https://github.com/user-attachments/assets/596e824d-8a7f-47de-bb6d-4159747ecaf0" />
 
 ##### Dat ziet er dan zo uit. 
