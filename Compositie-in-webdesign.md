@@ -23,7 +23,7 @@ Flow, oog bewegingen. (Heat map Onderzoek laten zien?) hoe test je dit?
 Leren op bestaande website, daarna toepassen leertaak en feedback halen.
 -->
 
-De _flow_ van je website bepaalt waar de gebruiker naar kijkt. Anders gezegd: met de _fLow_ bepaal jij waar de gebruiker naar kijkt. 
+De _flow_ van je website bepaalt waar de gebruiker naar kijkt. Anders gezegd: met de _flow_ bepaal jij waar de gebruiker naar kijkt. 
 
 > Flow is about movement and direction, and leading the eye from one part of a composition to another. You create flow through a combination of visual weight and visual direction. - [Design Principles: Compositional Flow And Rhythm](https://www.smashingmagazine.com/2015/04/design-principles-compositional-flow-and-rhythm/)
 
