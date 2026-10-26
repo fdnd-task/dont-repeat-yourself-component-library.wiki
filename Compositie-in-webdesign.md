@@ -120,6 +120,7 @@ Bronnen eyetracking onderzoeken
 ## Layout & spacing
 <!-- 
 Voorbeeld en tips en tricks 
+Visual direction in components
 
 Component card
 Tips & tricks. Set regels waarmee je je component kan reviewen.
@@ -129,29 +130,28 @@ Zoals consistentie. do's-dont voorbeelden in de slides, in deze tekst een set aa
 Cognitive load
 Containers
 Grouping
+Clutter
+Spacing
+White space
+
+
+Gestalt
 Proximity
 Simularity
 Continuity
 Clutter
-Spacing/white space
-
-
-Spacing systeem.
-Met een opdracht
-
-
-
-Visual direction in components
-
-
 -->
+
+
+### Opdracht Spacing between interface elements
 
 
 <!--
 
-Spacing system ui boekje
+Spacing systeem.
+Met een opdracht
 
-### Opdracht Spacing system toepassen
+Spacing system ui boekje
 
 
 -->
