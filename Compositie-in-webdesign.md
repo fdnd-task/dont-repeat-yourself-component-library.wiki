@@ -4,15 +4,15 @@ Waarin je (meer) leert over compositie, layout en spacing
 
 Compositie is hoe de verschillende elementen op de pagina of component staan, hoe groot ze zijn en waar ze staan. Met een goede compositie kan je je gebruiker helpen om belangrijke informatie te vinden en te verwerken. Met een slimme compositie kan je de ogen van de gebruiker leiden naar de belangrijke informatie!
 
-In deze workshop ga je eerst leren over _flow_ van een compositie, daarna ga je meer leren over het ontwerpen van componenten. 
+In deze workshop ga je eerst leren over _visual flow_ van een compositie, daarna ga je meer leren over het ontwerpen van componenten. 
  
 
 
-## Flow
+## Visual Flow
 
-De _flow_ van je website bepaalt waar de gebruiker naar kijkt. Anders gezegd: met de _flow_ bepaal jij waar de gebruiker naar kijkt. 
+De _visual flow_ van je website bepaalt waar de gebruiker naar kijkt. Anders gezegd: met de _visual flow_ bepaal jij waar de gebruiker naar kijkt. 
 
-> Flow is about movement and direction, and leading the eye from one part of a composition to another. You create flow through a combination of visual weight and visual direction. - [Design Principles: Compositional Flow And Rhythm](https://www.smashingmagazine.com/2015/04/design-principles-compositional-flow-and-rhythm/#compositional-flow)
+> Visual Flow is about movement and direction, and leading the eye from one part of a composition to another. You create flow through a combination of visual weight and visual direction. - [Design Principles: Compositional Flow And Rhythm](https://www.smashingmagazine.com/2015/04/design-principles-compositional-flow-and-rhythm/#compositional-flow)
 
 Met behulp van visuele hiërarchie bepaald je welke elementen belangrijk zijn en kan je het oog van de gebruiker leiden naar verschillende onderdelen van je website. 
 
@@ -23,7 +23,7 @@ Je weet al dat je visuele hiërarchie op verschillende manieren kan bereiken, zo
 - Kleur / contrast
 - Animatie
 
-#### Voorbeelden van _flow_ op de Spotify.design website
+#### Voorbeelden van _visual flow_ op de Spotify.design website
 
 De website van Spotify.design heeft een duidelijke flow. Van de tekst, naar het beeld, naar het pijltje met het 'scroll down' label. Door gebruik te maken van 'witruimte', door de tekst veel marge te geven, valt het op en krijgt de tekst visuele hiërarchie zodat hier eerst naar gekeken wordt:   
 <img width="720" alt="" src="https://github.com/user-attachments/assets/051e4a4c-b421-41f4-8c8c-2290d9f8a70b" />
@@ -34,7 +34,7 @@ Op deze pagina begin je met de grote witte tekst te lezen, en wordt je geholpen 
 
 ### Visual Direction
 
-Met _visual direction_ wordt bedoeld dat het oog van de gebruiker naar een bepaalde plek wordt geleid. Door gebruik te maken van visuele hiërarchie (_visuel weight_) kan je een kjkvolgorde ontwerpen in je compositie. 
+Met _visual direction_ wordt bedoeld dat het oog van de gebruiker naar een bepaalde plek wordt geleid. Door gebruik te maken van visuele hiërarchie (_visuel weight_) kan je een kijkvolgorde ontwerpen in je compositie. 
 
 > If visual weight is about attracting the eye to a particular location, then visual direction is about leading the eye to the next location. - [Design Principles: Visual Weight And Direction](https://www.smashingmagazine.com/2014/12/design-principles-visual-weight-direction/#visual-direction)
 
@@ -76,7 +76,7 @@ Deze _heatmap_ toont hoe gebruikers een pagina scannen. Duidelijke aanwijzingen 
 
 
 
-### Opdracht Flow 
+### Opdracht Visual Flow 
 
 Bekijk met je tafel een aantal pagina's die jullie hebben gemaakt voor de opdrachtgever. 
 
@@ -92,7 +92,7 @@ Squint test visuele hiërarchie/grouping/wit ruimte/spacing
 #### Visuele hiërarchie en Squint test
 Bepaal eerst de visuele hiërarchie van de betreffende viewport. Het is handig om je pagina op te delen in verschillende viewports en daar de flow te testen. De gebruiker ziet een pagina nooit in zijn geheel, maar scrollt door de pagina. 
 
-Een snelle en makkelijke manier om de visuele hiërarchie te testen is de Squint Test. Knijp met je ogen en kijk naar het ontwerp, je zou nu moeten zien wat de belangrijkste elementen zijn. Je kan de pagina ook blurren:
+Een snelle en makkelijke manier om de visuele hiërarchie te testen is de _Squint Test_. Knijp met je ogen en kijk naar het ontwerp, je zou nu moeten zien wat de belangrijkste elementen zijn. Je kan de pagina ook blurren:
 
 <img width="500" alt="" src="https://github.com/user-attachments/assets/bbeb4cae-ca93-4e8a-b3d9-a0cfa3dd453c" />
 
@@ -125,8 +125,6 @@ Bronnen eyetracking onderzoeken
 
 Tips en tricks voor _visual direction_ in components. 
 
-Deze voorbeelden komen uit de boekjes [Practical UI](https://www.practical-ui.com) van Adham Dannaway, en [Refactoring UI](https://refactoringui.com) van Adam Wathan & Steve Schoger. 
-
 - Start with too much white space, white space should be removed, not added
 - A large complex form is broken into smaller simpler steps to reduce Cognitive load
 - Remove unnecessary styles
@@ -135,7 +133,7 @@ Deze voorbeelden komen uit de boekjes [Practical UI](https://www.practical-ui.co
 - Removing containers can helpt simplify an interface, somethimes spacing is enough to clearly group related elements
 - Align related elements in a continuous line
 
-
+Deze voorbeelden komen uit de boekjes [Practical UI](https://www.practical-ui.com) van Adham Dannaway, en [Refactoring UI](https://refactoringui.com) van Adam Wathan & Steve Schoger. 
 
 <!--
 
