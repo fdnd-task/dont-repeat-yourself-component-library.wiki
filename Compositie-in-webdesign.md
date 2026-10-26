@@ -36,6 +36,7 @@ Je weet al dat je visuele hiërarchie op verschillende manieren kan bereiken, zo
 - Kleur / contrast
 - Animatie
 
+#### Voorbeelden van _flow_ op de Spotify.design website
 
 De website van Spotify.design heeft een duidelijke flow. Van de tekst, naar het beeld, naar het pijltje met het 'scroll down' label. Door gebruik te maken van 'witruimte', door de tekst veel marge te geven, valt het op en krijgt de tekst visuele hiërarchie zodat hier eerst naar gekeken wordt: 
 
