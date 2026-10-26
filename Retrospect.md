@@ -24,7 +24,7 @@ We gaan samen de bewijslast in portflow mappen op de indicatoren.
 
 De reden dat we jullie de milestone hebben laten toevoegen is om betere inzichten te verkrijgen hoe een sprint verloop is.
 
-### Opdracht: Velocity
+**🛠️ Opdracht: Velocity**
 - Zoek online op wat Velocity betekent, schrijf dit op het bord
 - Achterhaal als team hoeveel story points je in Sprint 14 en sprint 15 hebt verzet, schrijf dit op het bord
 - Bekijk de burn up chart van sprint 15, teken die op het bord, wat valt je op. Schrijf dit op het bord.
@@ -34,7 +34,7 @@ Voortaan ga je elke sprint milestones koppelen aan de issues. Dit wordt een stan
 
 Vorige sprint hebben we een [refinement](https://github.com/fdnd-task/lose-your-head-the-client-case/wiki/Refinement) gedaan, dit wordt een standaard meeting die je met het team hebt voordat de volgende sprint begint. Je zorg ervoor dat de backlog en het projectboard op orde staat voor de volgende sprintplanning.
 
-### Opdracht: Refinement.
+**🛠️ Opdracht: Refinement**
 
 - Doe de refinement met je team.
 - Check je huidige projectboard of alle issues waar je aan hebt gewerkt de milestone `sprint 15` hebben.
@@ -69,7 +69,6 @@ Elk team krijgt een link om uit te pluizen en te posten op het random kanaal. Je
 - Lees met elkaar het artikel goed door
 - Probeer de code uit, als dat mogelijk is, maak een voorbeeld op codepen (of Gist als het meer theoretisch is)
 - Post een samenvatting + voorbeeld in codepen **vandaag** op het random kanaal, tag je teamleden in de post. 
-
 
 |Team|Link|
 |------|-----|
