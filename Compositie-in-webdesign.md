@@ -25,7 +25,7 @@ Leren op bestaande website, daarna toepassen leertaak en feedback halen.
 
 De _flow_ van je website bepaalt waar de gebruiker naar kijkt. Anders gezegd: met de _flow_ bepaal jij waar de gebruiker naar kijkt. 
 
-> Flow is about movement and direction, and leading the eye from one part of a composition to another. You create flow through a combination of visual weight and visual direction. - [Design Principles: Compositional Flow And Rhythm](https://www.smashingmagazine.com/2015/04/design-principles-compositional-flow-and-rhythm/)
+> Flow is about movement and direction, and leading the eye from one part of a composition to another. You create flow through a combination of visual weight and visual direction. - [Design Principles: Compositional Flow And Rhythm](https://www.smashingmagazine.com/2015/04/design-principles-compositional-flow-and-rhythm/#compositional-flow)
 
 Met behulp van visuele hiërarchie bepaald je welke elementen belangrijk zijn en kan je het oog van de gebruiker leiden naar verschillende onderdelen van je website. 
 
@@ -49,7 +49,8 @@ Op deze pagina begin je met de grote witte tekst te lezen, en wordt je geholpen 
 
 Met _visual direction_ wordt bedoeld dat het oog van de gebruiker naar een bepaalde plek wordt geleid. Door gebruik te maken van visuele hiërarchie (_visuel weight_) kan je een kjkvolgorde ontwerpen in je compositie. 
 
-> If visual weight is about attracting the eye to a particular location, then visual direction is about leading the eye to the next location.
+> If visual weight is about attracting the eye to a particular location, then visual direction is about leading the eye to the next location. - [Design Principles: Visual Weight And Direction](https://www.smashingmagazine.com/2014/12/design-principles-visual-weight-direction/#visual-direction)
+
 <!-- Visuele hierarchie = visual weight -->
 
 De _visual direction_ van de kunst-pagina van de New York Times website, gaat van het artikel met de grootste foto, naar de kleinere foto en daarna naar de rest, van links naar rechts:  
@@ -106,10 +107,12 @@ Als de _visual direction_ overeenkomt met de belangrijkste functie van de pagina
 
 ### Bronnen 
 - [Design Principles: Compositional Flow And Rhythm](https://www.smashingmagazine.com/2015/04/design-principles-compositional-flow-and-rhythm/)
+- [Design Principles: Visual Weight And Direction](https://www.smashingmagazine.com/2014/12/design-principles-visual-weight-direction/)
 - [Design Principles: Dominance, Focal Points And Hierarchy](https://www.smashingmagazine.com/2015/02/design-principles-dominance-focal-points-hierarchy/)
-- [https://www.nngroup.com/articles/how-people-read-online/](https://www.nngroup.com/articles/how-people-read-online/)
+- [How people read online, nngroup.com](https://www.nngroup.com/articles/how-people-read-online/)
 
 <!--
+Bronnen eyetracking onderzoeken 
 - [The Love-at-First-Sight Gaze Pattern on Search-Results Pages](https://www.nngroup.com/articles/love-at-first-sight-pattern/)
 - [The Pinball Pattern of Scanning Search Results Pages](https://www.nngroup.com/videos/pinball-pattern/?lm=love-first-sight-eyetracking&pt=youtubevideo)
 - [The Lawn Mower Eyetracking Pattern for Scanning Comparison Tables](https://www.nngroup.com/articles/lawn-mower-pattern/)
