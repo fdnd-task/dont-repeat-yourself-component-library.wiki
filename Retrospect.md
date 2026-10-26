@@ -19,7 +19,16 @@ We gaan samen de bewijslast in portflow mappen op de indicatoren.
 
 **NB:** Herinnering, zog dat jouw docenten (Dorien en Justus) tot en met februari toegang hebben tot jouw portflow!
 
-## 2. Refinement (14:15)
+## 2. Scrum workshop + refinement (14:15)
+
+De reden dat we jullie de milestone hebben laten toevoegen is om betere inzichten te verkrijgen hoe een sprint verloop is.
+
+### Opdracht:
+- Achterhaal als team hoeveel story points je in Sprint 14 en sprint 15 hebt verzet, schrijf dit op het bord
+- Bekijk de burn up chart van sprint 15, wat valt je op. Schrijf dit op het bord.
+Extra: Voeg eens een milestone toe voor sprint 14 en vergelijk de twee sprints. 
+
+Voortaan ga je elke sprint milestones koppelen aan de issues. Dit wordt een standaard in je workflow.
 
 Vorige sprint hebben we een [refinement](https://github.com/fdnd-task/lose-your-head-the-client-case/wiki/Refinement) gedaan, dit wordt een standaard meeting die je met het team hebt voordat de volgende sprint begint. Je zorg ervoor dat de backlog en het projectboard op orde staat voor de volgende sprintplanning.
 
@@ -28,13 +37,12 @@ Vorige sprint hebben we een [refinement](https://github.com/fdnd-task/lose-your-
 - Doe de refinement met je team.
 - Check je huidige projectboard of alle issues waar je aan hebt gewerkt de milestone `sprint 15` hebben.
 
-## 3. Scrum workshop (15:00)
-
-De reden dat we jullie de milestone hebben laten toevoegen is om betere inzichten te verkrijgen hoe een sprint verloop is.
-
-### Opdracht:
-- Achterhaal als team hoeveel story points je in Sprint 14 en sprint 15 hebt verzet, schrijf dit op het bord
-- Bekijk de burn up chart van sprint 15, wat valt je op. Schrijf dit op het bord.
+Standaard SCRUM meetings in de sprints:
+- Sprintplanning
+- Dagelijkse standups
+- Sprint review
+- Refinement
+- Retrospective
 
 ## 3. Retrospect (15:30)
 
