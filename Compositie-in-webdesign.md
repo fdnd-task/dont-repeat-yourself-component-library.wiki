@@ -6,18 +6,9 @@ Compositie is hoe de verschillende elementen op de pagina of component staan, ho
 
 In deze workshop ga je eerst leren over _flow_ van een compositie, daarna ga je meer leren over het ontwerpen van componenten. 
  
-<!--
-Layout & compositie hele website, daarna component/card design.
-Leren op bestaande website, daarna toepassen leertaak en feedback halen.
--->
 
 
 ## Flow
-<!-- 
-Macro layout: Uitleg over Flow met voorbeelden 
-Flow, oog bewegingen. (Heat map Onderzoek laten zien?) hoe test je dit?
-Leren op bestaande website, daarna toepassen leertaak en feedback halen.
--->
 
 De _flow_ van je website bepaalt waar de gebruiker naar kijkt. Anders gezegd: met de _flow_ bepaal jij waar de gebruiker naar kijkt. 
 
@@ -89,11 +80,20 @@ Deze _heatmap_ toont hoe gebruikers een pagina scannen. Duidelijke aanwijzingen 
 <!--
 one primary action per screen/viewport/section
 visual direction per viewport
-Squinch test visuele hiërarchie/grouping/wit ruimte/spacing
+Squint test visuele hiërarchie/grouping/wit ruimte/spacing
 -->
 
 Bekijk met je tafel een aantal pagina's die jullie hebben gemaakt voor de opdrachtgever. 
 
+#### Visuele hiërarchie en Squint test
+Bepaal eerst de visuele hiërarchie van de betreffende viewport. Het is handig om je pagina op te delen in verschillende viewports en daar de flow te testen. De gebruiker ziet een pagina nooit in zijn geheel, maar scrollt door de pagina. 
+
+Een snelle en makkelijke manier om de visuele hiërarchie te testen is de Squint Test. Knijp met je ogen en kijk naar het ontwerp, je zou nu moeten zien wat de belangrijkste elementen zijn. Je kan de pagina ook blurren:
+
+<img width="700" alt="" src="https://github.com/user-attachments/assets/bbeb4cae-ca93-4e8a-b3d9-a0cfa3dd453c" />
+
+
+#### Visual direction schetsen
 Teken de pagina's als wireframe en noteer wat de _visual direction_ is, omcirkel de focal points, het dominant element, en geef aan op welke manier visuele hiërarchie is gebruikt. 
 
 Als de _visual direction_ overeenkomt met de belangrijkste functie van de pagina en wat je wil 'vertellen', dan zit je goed met je ontwerp. Als de _visuele direction_ onduidelijk is maak dan een issue voor een redesign. 
@@ -118,9 +118,20 @@ Bronnen eyetracking onderzoeken
 
 
 ## Layout & spacing
-<!-- 
-Voorbeeld en tips en tricks 
-Visual direction in components
+
+Tips en tricks van Visual direction in components kan je leren. Deze voorbeelden komen uit de boekjes [Practical UI](https://www.practical-ui.com) van Adham Dannaway, en [Refactoring UI](https://refactoringui.com) van Adam Wathan & Steve Schoger. 
+
+- Start with too much white space, white space should be removed, not added
+- A large complex form is broken into smaller simpler steps to reduce Cognitive load
+- Remove unnecessary styles
+- Containers can be used as a grouping method
+- Use spacing to create groups, to declutter and simplify the interface
+- Removing containers can helpt simplify an interface, somethimes spacing is enough to clearly group related elements
+- Align related elements in a continuous line
+
+
+
+<!--
 
 Component card
 Tips & tricks. Set regels waarmee je je component kan reviewen.
@@ -144,6 +155,8 @@ Clutter
 
 
 ### Opdracht Spacing between interface elements
+
+
 
 
 <!--
