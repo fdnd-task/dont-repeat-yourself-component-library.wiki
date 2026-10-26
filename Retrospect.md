@@ -42,15 +42,14 @@ Afgelopen drie weken hebben jullie met een nieuw team samengewerkt aan het proje
 
 **🛠️ Opdracht retrospective**
 
-<!--
-Jullie gaan een retrospective met elkaar houden volgens een vast format. Lees op [Retromat](https://retromat.org/en/?id=76-121-50-73-102) hoe de onderstaande stappen gaan. 
+Jullie gaan een retrospective met elkaar houden volgens een vast format. Lees op [Retromat](https://retromat.org/en/?id=18-7-37-117-23) hoe de onderstaande stappen gaan. 
 
-1. Set the stage - Round of admiration (#76) 
-2. Gather Data - The good the bad and the ugly (#121)
-3. Generate insights - Wish granted (#50)
-4. Decide what to do - Pitch (#73)
-5. Close the retrospective - You and me (#102)
--->
+1. Check In - Amazon Review (#18) 
+2. Gather Data - Mad Sad Glad (#7)
+3. Generate insights - Remember the Future (#37)
+4. Decide what to do - Maximize Follow Through (#117)
+5. Close the retrospective - Feedback Door - Smilies (#23)
+
 Na deze retro ga je de `CONTRIBUTING.md` bijwerken op basis van de nieuwe afspraken. 
 
 ## 4. Living standards (16:30)
