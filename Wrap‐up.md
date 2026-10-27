@@ -74,7 +74,7 @@ Deugdelijk handelen, iets wat elk persoon in potentie kan doen, is gericht op he
 
 **🛠️ Opdracht mentor feedback (30 minuten)**  
 
-1. Beschrijf bij elk van je taken als [mentor](https://github.com/fdnd-task/mentor/blob/main/docs/INSTRUCTIONS.md#werkwijze) de extremen van het "tekort" en "teveel" en maak hier een lijn van:
+1. Beschrijf bij elk van je taken als mentor de extremen van het "tekort" en "teveel" en maak hier een lijn van:
 
 ```
 Tekort ---------------------------- Teveel
