@@ -22,15 +22,19 @@ We gaan samen de bewijslast in portflow mappen op de indicatoren.
 
 ## 2. Scrum workshop + refinement (14:15)
 
+Jullie hebben elke sprint gepokerplannend. Als het goed is zijn jullie daar elke sprint beter in geworden en liggen jullie tijdens het pokeren steeds dichter bij elkaar. Hierdoor zou de pokerplanning ook steeds sneller gaan, zeker omdat jullie ook al de refinement uitvoeren en dus precies weten wat elke story inhoud.
+
+Storypoints is niet alleen nuttig om met elkaar overeenstemming te krijgen over hoeveel werk een story is, het is ook een manier om te achterhalen hoeveel werk je kunt verzetten in een sprint.
+
 De reden dat we jullie de milestone hebben laten toevoegen is om betere inzichten te verkrijgen hoe een sprint verloop is.
 
 **🛠️ Opdracht: Velocity**
 - Zoek online op wat Velocity betekent, schrijf dit op het bord
 - Achterhaal als team hoeveel story points je in Sprint 14 en sprint 15 hebt verzet, schrijf dit op het bord
-- Bekijk de burn up chart van sprint 15, teken die op het bord, wat valt je op. Schrijf dit op het bord.
+- Bekijk de burn up chart van sprint 15, teken die op het bord (met de dagen van deze sprint), wat valt je op. Schrijf dit op het bord.
 Extra: Voeg eens een milestone toe voor sprint 14 en vergelijk de twee sprints. 
 
-Voortaan ga je elke sprint milestones koppelen aan de issues. Dit wordt een standaard in je workflow.
+Voortaan ga je elke sprint [milestones](https://docs.github.com/en/issues/using-labels-and-milestones-to-track-work/creating-and-editing-milestones-for-issues-and-pull-requests) koppelen aan de issues. Dit wordt een standaard in je workflow.
 
 Vorige sprint hebben we een [refinement](https://github.com/fdnd-task/lose-your-head-the-client-case/wiki/Refinement) gedaan, dit wordt een standaard meeting die je met het team hebt voordat de volgende sprint begint. Je zorg ervoor dat de backlog en het projectboard op orde staat voor de volgende sprintplanning.
 
@@ -48,7 +52,7 @@ Standaard SCRUM meetings in de sprints:
 
 ## 3. Retrospect (15:30)
 
-Afgelopen drie weken hebben jullie met een nieuw team samengewerkt aan het project. Hoe kun je deze samenwerking verder verbeteren, dat kun je mooi onderzoeken met een retrospective (ook een onderdeel van Scrum). 
+Afgelopen drie weken hebben jullie met een nieuw team samengewerkt aan het project. Hoe kun je deze samenwerking verder verbeteren, dat kun je mooi onderzoeken met een retrospective (een van de standaard meetings van SCRUM). 
 
 **🛠️ Opdracht retrospective**
 
