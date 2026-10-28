@@ -1,10 +1,6 @@
-# Don't Repeat Yourself - Component Library
-
-## Retrospect
-
 Terugkijken op de afgelopen 3 weken, wat heb je allemaal geleerd en wat kan je de volgende keer beter doen? 
 
-## Aanpak
+### Aanpak
 
 Jullie hebben de sprint review achter de rug, dus nu is het tijd om te reflecteren op de samenwerking de afgelopen twee weken. Vandaag gaan jullie aan de slag met de volgende onderdelen:
 
