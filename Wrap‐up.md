@@ -62,7 +62,9 @@ Toepassen van de inzichten op jullie eigen project.
 
 ### 4. Mentor feedback
 
-Veel mentoren hebben feedback gekregen van de eerstejaars. Jullie hebben zelf ook gereflecteerd op je rol als mentor. Vandaag gaan we dit samenvoegen. We gaan hiervoor een oefening uitvoeren, geïnspireerd op de *mesotesleer*, de leer van het juiste midden, van filosoof Aristoteles. 
+Vandaag gaan jullie reflecteren op jullie rol als mentor. Daarna krijgen jullie feedback van de eerstejaars op jullie rol als mentor en gaan jullie die twee samenvoegen.
+
+We gaan hiervoor een oefening uitvoeren, geïnspireerd op de *mesotesleer*, de leer van het juiste midden, van filosoof Aristoteles. 
 
 Arie schreef dat elke deugd, een handeling die ‘goed’ is, in het midden tussen twee ondeugden staat. De ondeugden beschrijven de uitersten van een tekort of teveel aan die deugd. De deugd moed staat bijvoorbeeld tussen lafheid en overmoed. 
 
@@ -98,8 +100,6 @@ Tekort ---------------------------- Teveel
 4. Bepaal per taak het punt waar je na volgende periode zou willen staan.
 
 5. Formuleer verbeterpunten in je mentorschap om de gewenste positie te bereiken. Neem in je overweging de eerder voorgenomen verbeteringen mee.
-
-_Neem dit mee naar vrijdag, dan combineren we de feedback van de eerstejaars met de zelfreflectie die je nu hebt gemaakt._
 
 ### 5. Voorbereiding Retrospect
 
