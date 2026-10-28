@@ -1,7 +1,3 @@
-# Don't Repeat Yourself
-
-## Component as a building block
-
 Over het structureren van componenten met een design system en een standaard in naamgeving.
 
 ### Aanpak
