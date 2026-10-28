@@ -1,6 +1,3 @@
-# Don't Repeat Yourself - Component Library
-
-## Sprint Planning
 
 Project en werkzaamheden plannen met je team.
 
