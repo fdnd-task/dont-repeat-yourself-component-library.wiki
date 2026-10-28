@@ -110,9 +110,10 @@ Voor vrijdag hebben jullie portflow bewijslast klaar om te mappen op indicatoren
 1. S15: Component as a building block
 2. S15: Code & Design Review W1
 3. S15: Composition in webdesign
-4. S15: Sprint review (na sprint review)
-5. S15: Mentorschap (komt vrijdag)
-6. S15: Retrospect (komt vrijdag)
+4. S15: Dry feedback
+5. S15: Sprint review (na sprint review)
+6. S15: Mentorschap (komt vrijdag)
+7. S15: Retrospect (komt vrijdag)
 
 ### ✒️ Leervragen (learning journal)
 
