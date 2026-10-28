@@ -114,7 +114,7 @@ In de level 5 _User preference media features_ kan je in CSS rekening houden met
 Onderzoek met je tafel welke Media Features van mediaqueries er zijn in Level 3, 4 en 5 van de W3C specs.
 -->
 
-### 👉 Opdracht User preference media features
+### 👉 Opdracht: Ontwerp de User preference media features voor jullie opdracht
 Ontwerp met je team een component voor verschillende _User preference media features_.
 
 Lees eerst met je team het onderdeel 'Responsive to the user' op https://web.dev/articles/new-responsive#responsive_to_the_user
@@ -184,7 +184,7 @@ Bijvoorbeeld dit [planten _card_ component](https://codepen.io/una/pen/mdOgyVL) 
 ```
 
 
-### Opdracht 👉 Component in detail ontwerpen en bouwen met container queries
+### Opdracht: Component in detail ontwerpen en bouwen met container queries voor jullie opdracht
 
 Bekijk met je team de voorbeeld video met de planten in het onderdeel 'Responsive to the container' op https://web.dev/articles/new-responsive#responsive_to_the_container
 
