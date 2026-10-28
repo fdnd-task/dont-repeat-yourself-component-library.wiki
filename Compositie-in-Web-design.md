@@ -158,7 +158,7 @@ Clutter
 -->
 
 
-### Opdracht: Ontwerp een spacing systeem voor jullie opdracht
+### 🛠️ Opdracht: Ontwerp een spacing systeem voor jullie opdracht
 Is de spacing van jullie website consistent doorgevoerd? 
 
 #### Spacing systeem, set of predefined spacing options
