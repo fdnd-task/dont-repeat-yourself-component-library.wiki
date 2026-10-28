@@ -66,7 +66,7 @@ Jullie gaan een retrospective met elkaar houden volgens een vast format. Lees op
 
 Na deze retro ga je de `CONTRIBUTING.md` bijwerken op basis van de nieuwe afspraken. 
 
-## 4. Living standards (16:30)
+## 4. Living standards, voer je uit in de assessment week
 
 Elk team krijgt een link om uit te pluizen en te posten op het random kanaal. Je leest met elkaar het artikel en probeert wat voorbeelden uit, indien dat mogelijk is. 
 
