@@ -1,7 +1,3 @@
-# Don't Repeat Yourself
-
-## Code & Design review - Component
-
 Jullie zijn voor de website van de opdrachtgever een component design system aan het ontwerpen en maken. 
 Een component design system zorgt voor herbruikbaarheid, consistentie en schaalbaarheid binnen projecten.
 
