@@ -158,17 +158,17 @@ Clutter
 -->
 
 
-### Opdracht Spacing between interface elements
+### Opdracht: Ontwerp een spacing systeem voor jullie opdracht
 Is de spacing van jullie website consistent doorgevoerd? 
 
-#### Set of predefined spacing options
+#### Spacing systeem, set of predefined spacing options
 Adham Dannaway beschrijft in zijn boek 'Pracical UI' een _spacing system_ met een set regels zodat de ruimtes tussen de verschillende onderdelen van je website consistent zijn. 
 
 Dit is een voorbeeld systeem waarvoor XS spacing `8px` gebruikt wordt, en voor XXL spacing `80px`. 
 
 <img width="500" alt="" src="https://github.com/user-attachments/assets/596e824d-8a7f-47de-bb6d-4159747ecaf0" />
 
-##### Dat ziet er dan zo uit. 
+#### Dat ziet er dan zo uit. 
 
 XS wordt gebruikt voor de witruimte tussen titels en teksten in _cards_:   
 <img width="500" alt="" src="https://github.com/user-attachments/assets/7f11cb6b-5bb2-4beb-aa74-ad44a0cb0ebb" />
@@ -187,9 +187,10 @@ XL wordt gebruikt voor de witruimte tussen de verschillende onderdelen van de we
 #### Ontwerp een systeem voor spacing 
 
 Zet voor jullie opdracht een systeem voor spacing op en verwerk dit in jullie styleguide. 
-Bepaal welke onderdelen XS, S, M, L , XL spacing moeten hebben.
+Analyseer eerst jullie ontwerp in Figma en noteer de waarden van de spacing die jullie nu gebruiken. 
+Bepaal het spacing systeem en welke onderdelen XS, S, M, L , XL spacing moeten hebben.
 
-
+Verwerk het spacing systeem in de global stylesheet
 
 
 <!--
