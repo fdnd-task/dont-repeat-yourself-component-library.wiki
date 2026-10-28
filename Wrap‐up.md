@@ -62,7 +62,7 @@ Toepassen van de inzichten op jullie eigen project.
 
 ### 4. Mentor feedback
 
-Vandaag gaan jullie reflecteren op jullie rol als mentor. Daarna krijgen jullie feedback van de eerstejaars op jullie rol als mentor en gaan jullie die twee samenvoegen.
+Vandaag gaan jullie reflecteren op jullie rol als mentor. Daarbij krijgen jullie feedback van de eerstejaars op jullie rol als mentor en gaan jullie die twee samenvoegen.
 
 We gaan hiervoor een oefening uitvoeren, geïnspireerd op de *mesotesleer*, de leer van het juiste midden, van filosoof Aristoteles. 
 
