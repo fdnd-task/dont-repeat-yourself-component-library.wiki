@@ -60,8 +60,7 @@ Na deze retro ga je de `CONTRIBUTING.md` bijwerken op basis van de nieuwe afspra
 
 We gaan samen de bewijslast in portflow mappen op de indicatoren. 
 
-**NB:** Herinnering, zog dat jouw docenten (Dorien en Justus) tot en met februari toegang hebben tot jouw portflow!
-
+**NB:** Herinnering, zorg dat jouw docenten (Dorien en Justus) tot en met februari toegang hebben tot jouw portflow!
 
 ## 4. Living standards, voer je uit in de assessment week
 
