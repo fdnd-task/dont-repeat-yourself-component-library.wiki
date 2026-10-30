@@ -31,6 +31,7 @@ Vorige sprint hebben we een [refinement](https://github.com/fdnd-task/lose-your-
 
 - Doe de refinement met je team.
 - Check je huidige projectboard of alle issues waar je aan hebt gewerkt de milestone `sprint 15` hebben.
+- Teken op het bord de drie weken en wanneer welke scrum meeting plaatsvindt. 
 
 Standaard SCRUM meetings in de sprints:
 - Sprintplanning
