@@ -4,19 +4,12 @@ Terugkijken op de afgelopen 3 weken, wat heb je allemaal geleerd en wat kan je d
 
 Jullie hebben de sprint review achter de rug, dus nu is het tijd om te reflecteren op de samenwerking de afgelopen twee weken. Vandaag gaan jullie aan de slag met de volgende onderdelen:
 
-1. Mappen van bewijslast
-2. Scrum workshop + refinement
-3. Retrospect
+1. Scrum workshop + refinement
+2. Retrospect
+3. Mappen van bewijslast
 4. Living standards
-5. Checkout
 
-## 1. Mappen van bewijslast (14:00)
-
-We gaan samen de bewijslast in portflow mappen op de indicatoren. 
-
-**NB:** Herinnering, zog dat jouw docenten (Dorien en Justus) tot en met februari toegang hebben tot jouw portflow!
-
-## 2. Scrum workshop + refinement (14:30)
+## 1. Scrum workshop + refinement (14:00)
 
 Jullie hebben elke sprint gepokerplannend. Als het goed is zijn jullie daar elke sprint beter in geworden en liggen jullie tijdens het pokeren steeds dichter bij elkaar. Hierdoor zou de pokerplanning ook steeds sneller gaan, zeker omdat jullie ook al de refinement uitvoeren en dus precies weten wat elke story inhoud.
 
@@ -46,7 +39,7 @@ Standaard SCRUM meetings in de sprints:
 - Refinement
 - Retrospective
 
-## 3. Retrospect (15:30)
+## 2. Retrospect (15:00)
 
 Afgelopen drie weken hebben jullie met een nieuw team samengewerkt aan het project. Hoe kun je deze samenwerking verder verbeteren, dat kun je mooi onderzoeken met een retrospective (een van de standaard meetings van SCRUM). 
 
@@ -61,6 +54,13 @@ Jullie gaan een retrospective met elkaar houden volgens een vast format. Lees op
 5. Close the retrospective - Feedback Door - Smilies (#23)
 
 Na deze retro ga je de `CONTRIBUTING.md` bijwerken op basis van de nieuwe afspraken. 
+
+## 3. Mappen van bewijslast (16:00)
+
+We gaan samen de bewijslast in portflow mappen op de indicatoren. 
+
+**NB:** Herinnering, zog dat jouw docenten (Dorien en Justus) tot en met februari toegang hebben tot jouw portflow!
+
 
 ## 4. Living standards, voer je uit in de assessment week
 
@@ -102,12 +102,3 @@ Zet de antwoorden in je learning journal.
 
 - Wat waren de belangrijkste punten uit de retrospective?
 - Benoem de inzichten die je hebt gekregen rondom de voortgang van je sprint
-
-## 5. Checkout (16:45)
-
-Voeg een portflow vrij tekst veld item toe en doe een reflectie (max 1 A4): Welke capaciteiten en beperkingen ben je van jezelf tegengekomen tijdens de retro, hoe heb je het vermogen van anderen gewaardeerd en is het gelukt deze zaken bespreekbaar te maken.
-
-Voeg ook een link toe naar je ge-update `CONTRIBUTING.md` bestand.
-
-Noem het: “S15: Retrospect” en koppel deze aan Lerend Vermogen 3.5.3!
-
