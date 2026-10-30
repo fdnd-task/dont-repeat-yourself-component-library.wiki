@@ -16,7 +16,7 @@ We gaan samen de bewijslast in portflow mappen op de indicatoren.
 
 **NB:** Herinnering, zog dat jouw docenten (Dorien en Justus) tot en met februari toegang hebben tot jouw portflow!
 
-## 2. Scrum workshop + refinement (14:15)
+## 2. Scrum workshop + refinement (14:30)
 
 Jullie hebben elke sprint gepokerplannend. Als het goed is zijn jullie daar elke sprint beter in geworden en liggen jullie tijdens het pokeren steeds dichter bij elkaar. Hierdoor zou de pokerplanning ook steeds sneller gaan, zeker omdat jullie ook al de refinement uitvoeren en dus precies weten wat elke story inhoud.
 
