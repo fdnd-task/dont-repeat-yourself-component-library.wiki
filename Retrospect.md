@@ -72,7 +72,7 @@ Elk team krijgt een link om uit te pluizen en te posten op het random kanaal. Je
 
 |Team|Link|
 |------|-----|
-|Toolgankelijk|https://lea.verou.me/blog/2026/dark-mode-toggles-2/ + https://www.bram.us/2026/08/18/the-case-for-tri-state-dark-mode-toggles/|
+|Toolgankelijk|https://lea.verou.me/blog/2026/dark-mode-toggles-2/ + https://www.bram.us/2026/08/18/the-case-for-tri-state-dark-mode-toggles/ (wat is jullie mening?)|
 |Herstelkompas|https://utilitybend.com/blog/container-style-queries-and-advanced-attr-rethinking-how-to-wire-up-my-components-in-css|
 |Africanair|https://www.smashingmagazine.com/2024/05/naming-best-practices/|
 |Herstelkompas|https://www.bram.us/2026/09/07/animating-css-grid-layouts-with-css-anchor-positioning/|
