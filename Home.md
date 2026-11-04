@@ -2,7 +2,7 @@
 Ontwikkel een website voor een opdrachtgever op basis van een component library.
 
 ## Context
-Deze leertaak hoort bij sprint 16 Don't Repeat Yourself. Dit is een opdracht die je deels individueel en deels als team uitvoert in je project voor een opdrachtgever.
+Deze leertaak hoort bij sprint 15 Don't Repeat Yourself. Dit is een opdracht die je deels individueel en deels als team uitvoert in je project voor een opdrachtgever.
 
 ## Doel van deze opdracht
 Je leert hoe je herbruikbare stukken code op een systematische manier ontsluit zodat jij en jouw mede frontenders ze kunnen gebruiken in andere projecten.
